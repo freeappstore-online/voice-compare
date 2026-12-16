@@ -1,0 +1,21 @@
+{
+  "name": "voice-compare",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  },
+  "scripts": {
+    "dev": "pnpm --filter @voice-compare/web dev",
+    "build": "pnpm --filter @voice-compare/web build",
+    "preview": "pnpm --filter @voice-compare/web preview",
+    "typecheck": "pnpm --filter @voice-compare/web exec tsc -b",
+    "test": "pnpm --filter @voice-compare/web test"
+  }
+}
