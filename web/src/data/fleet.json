@@ -1,0 +1,190 @@
+{
+  "updatedAt": "2026-12-17",
+  "inventory": [
+    {
+      "app": "sayback",
+      "status": "default + comparison/fallbacks",
+      "model": "kokoro v1.0; kokoro v1.1-zh; melotts zh_en",
+      "voice": "zm_yunxi; zf_xiaoyi; zf_001; melo",
+      "notes": "Default Chinese set is v1.0 yunxi. Four platform sets each have 2126 primary artifacts; all 2126 keys intersect. Per-app repairs may override primary recordings, and known defective primary keys are skipped. All 5 chosen keys are outside skipPrimaryKeys, but repair sets need checking for exact UI parity. Browser voice final fallback; human and frozen bundled recordings precede browser. Local rendering prohibited by owner decision #24. Historical ASR benchmark uses different frontend and is not fresh production quality validation.",
+      "sources": [
+        "web/src/audio/config.json",
+        "web/src/audio/clips.ts",
+        "docs/audio-generation.md",
+        "docs/audio-voices.md"
+      ],
+      "sourceCommit": "c8c52abdfb6ebe9c99753ca50d1fd3b5e70f365d"
+    },
+    {
+      "app": "dialogue",
+      "status": "default accepted platform, bundled MP3 fallback",
+      "model": "kokoro v1.0",
+      "voice": "zf_xiaobei (them), zm_yunxi (you)",
+      "notes": "270 them and 279 you platform artifacts on audit. Whole-line recordings synthetic unreviewed. Pause-between-words plays bundled word MP3s. Typed free text uses browser zh-CN voice. Bundled generator uses lang=cmn without misaki phoneme override, an important difference from best historical Sayback frontend.",
+      "sources": [
+        "web/src/dialogue/audio.ts",
+        "web/src/dialogue/community-sets.json",
+        "web/src/dialogue/AUDIO.md",
+        "scripts/generate-audio.py",
+        "scripts/audio_lines.py"
+      ],
+      "sourceCommit": "5d6002e4b6bc21ae5bb52ef91351f921c4d61436"
+    },
+    {
+      "app": "hanzi-practice",
+      "status": "optional experimental fallback, human is default",
+      "model": "hexgrad/Kokoro-82M-v1.1-zh",
+      "voice": "zf_001",
+      "notes": "400 original isolated character clips at speed .85, 24 kHz, not word/narration clips; human default 480 characters and 246 whole words. User can reorder human/Kokoro/browser. Optional Kokoro drew negative native-speaker feedback. Prior Qwen3-TTS 0.6B Serena experiment unsuitable on several isolated characters, not deployed; Fish never generated.",
+      "sources": [
+        "docs/audio.md",
+        "web/src/audio-settings.ts",
+        "web/src/playback.ts",
+        "web/public/audio/kokoro/manifest.json",
+        "web/public/audio/v2/manifest.json"
+      ],
+      "sourceCommit": "df91c1ab8a8f9401eadcf2b91d60657f9c64e8fc"
+    },
+    {
+      "app": "chinese-chat",
+      "status": "optional downloadable model; device is default",
+      "model": "onnx-community/Kokoro-82M-v1.1-zh-ONNX revision 6cc0f0d2ebe369a68b0df87c2b65c1af8c0ac3e3",
+      "voice": "zf_001",
+      "notes": "q8 WASM 127 MB, speed .9, 24 kHz. Custom pinyin-pro to zhuyin frontend with third-tone sandhi. Rejects Latin/digits to device fallback; tokens truncated to 510. No fixed prerecorded production model clip. README 340 MB WebGPU is stale relative to code. Device selector prefers local enhanced/premium, then Ting-Ting then first zh-CN voice.",
+      "sources": [
+        "web/src/App.tsx",
+        "web/src/voice.worker.ts",
+        "web/src/model-worker.ts",
+        "web/src/say.ts",
+        "web/src/zhuyin.ts"
+      ],
+      "sourceCommit": "62210fb12d60ab7b42bfb00648a4db87b55ca460"
+    },
+    {
+      "app": "handict",
+      "status": "optional downloadable model; browser is default",
+      "model": "onnx-community/Kokoro-82M-v1.1-zh-ONNX revision 6cc0f0d2ebe369a68b0df87c2b65c1af8c0ac3e3",
+      "voice": "zf_001",
+      "notes": "Same q8 WASM 127 MB and custom zhuyin frontend as Chinese Chat; .9 speed; model clips not prerecorded. On fallback chooses device zh-CN voice.",
+      "sources": [
+        "web/src/settings.ts",
+        "web/src/models/voice.worker.ts",
+        "web/src/models/model-worker.ts",
+        "web/src/models/say.ts",
+        "web/src/models/zhuyin.ts"
+      ],
+      "sourceCommit": "abfa680377efc4af5fafc15d791e4d0c91e0d9e0"
+    },
+    {
+      "app": "chinese-reader",
+      "status": "device default; bundled offline fallback",
+      "model": "browser device synthesis; eSpeak 1.49.1",
+      "voice": "device selected Mandarin; eSpeak zh",
+      "notes": "eSpeak is an active actual fleet TTS engine. Bundled JS worker sets zh and base rate 165, output stereo converted to mono 22050 Hz. Device default rate .85; offline can be explicitly selected. Optional local runner accepts arbitrary OpenAI-compatible TTS but only localhost page can invoke it per usePlayer; no fixed deployed model validated.",
+      "sources": [
+        "web/src/usePlayer.ts",
+        "web/src/offlineSpeech.ts",
+        "web/src/runner.ts",
+        "runner/README.md"
+      ],
+      "sourceCommit": "a2cd496d3f4d9e581a0c11f096288e36391d24fb"
+    },
+    {
+      "app": "language",
+      "status": "shared ready recordings first, device fallback",
+      "model": "dynamic shared speech profile, zh-kokoro-v1-yunxi-v1 observed; browser synthesis",
+      "voice": "zm_yunxi for shared profile, otherwise device",
+      "notes": "Discover profiles dynamically; lookup never queues generation. Ready recordings reused across apps; device voice full locale and local preference. Missing/pending does not imply published recording.",
+      "sources": [
+        "docs/AUDIO.md",
+        "web/src/services/speech.ts",
+        "web/src/services/speechVoices.ts"
+      ],
+      "sourceCommit": "9724d6cd118040f3ea1cfa1ca72977a760960b69"
+    },
+    {
+      "app": "mandarin-english",
+      "status": "browser only",
+      "model": "Web Speech API device synthesis",
+      "voice": "browser selected zh-CN",
+      "notes": "No fixed vendor/model/voice ID. Rate from settings; only utterance.lang set, OS/browser chooses actual voice.",
+      "sources": [
+        "web/src/App.tsx"
+      ],
+      "sourceCommit": "33afe55ec1accb88ce998466d8f7fe1bdf38bee5"
+    },
+    {
+      "app": "math",
+      "status": "browser only when Chinese selected",
+      "model": "Web Speech API device synthesis",
+      "voice": "browser selected zh-CN",
+      "notes": "Reads math problem in selected locale, rate .92, pitch 1.",
+      "sources": [
+        "web/src/services/speech.ts",
+        "web/src/services/i18n.ts"
+      ],
+      "sourceCommit": "3eb76b2acaefa634bc0fc01739ef7e9a050ad69c"
+    },
+    {
+      "app": "quiz",
+      "status": "browser only when Chinese selected",
+      "model": "Web Speech API device synthesis",
+      "voice": "browser selected zh-CN",
+      "notes": "Reads question/options in selected locale, rate .95, pitch 1.",
+      "sources": [
+        "web/src/services/speech.ts",
+        "web/src/services/i18n.ts"
+      ],
+      "sourceCommit": "4d3a7c1d003908de612f10ea20d29e72cba0e6d8"
+    },
+    {
+      "app": "books",
+      "status": "no active Chinese audiobook edition",
+      "model": "kokoro",
+      "voice": "af_heart (English)",
+      "notes": "Edition language en. Generic narration engine accepts zh->cmn but that capability is not active Chinese content. Community set 079c673b-09c8-4c84-be8e-e6907108619f English.",
+      "sources": [
+        "edition/config.json",
+        "scripts/audio/engine.py"
+      ],
+      "sourceCommit": "e7c26b211204babda239f40d00d7fc3843e3f5a5"
+    },
+    {
+      "app": "libros",
+      "status": "no active Chinese audiobook edition",
+      "model": "kokoro",
+      "voice": "ef_dora (Spanish)",
+      "notes": "Edition language es. Generic copied engine supports zh->cmn, not evidence of Chinese narration in production.",
+      "sources": [
+        "edition/config.json",
+        "scripts/audio/engine.py"
+      ],
+      "sourceCommit": "ce33f68f7ed7ab87f61141355567b2de0a47f6a6"
+    },
+    {
+      "app": "books-pipeline",
+      "status": "no independent Chinese audiobook edition found",
+      "model": "kokoro",
+      "voice": "af_heart (English configuration)",
+      "notes": "Local English pipeline copy, not evidence of separately deployed Chinese app.",
+      "sources": [
+        "edition/config.json",
+        "scripts/audio/engine.py"
+      ],
+      "sourceCommit": "41a23004dccada3e356db5f1a9e7a165bd15432a"
+    },
+    {
+      "app": "poetry",
+      "status": "no Chinese narration",
+      "model": "kokoro v1.0",
+      "voice": "af_heart (English)",
+      "notes": "English narration only. No browser speech fallback. Russian poems are not narrated by Kokoro.",
+      "sources": [
+        "README.md",
+        "web/src/audio/config.json",
+        "web/src/audio/recordings.ts"
+      ],
+      "sourceCommit": "0e5e594a6ad864655ded4d867bae6d2133437eff"
+    }
+  ]
+}

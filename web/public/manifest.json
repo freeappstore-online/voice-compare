@@ -1,6 +1,6 @@
 {
-  "name": "voice-compare",
-  "short_name": "voice-compare",
+  "name": "Voice Compare",
+  "short_name": "Voices",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -28,5 +28,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "description": "Listen side by side to TTS voices in different languages, with English translations."
 }

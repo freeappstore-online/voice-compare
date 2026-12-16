@@ -1,0 +1,332 @@
+[
+  {
+    "id": "bank-account-1-zh-kokoro-yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4426a0f8bd21a50c6d173d78d0a69599b42f60c7a53101e585707f58fa0b010e?v=052248399b64cd6c",
+    "localPath": "/audio/bank-account-1-zh-kokoro-yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4426a0f8bd21a50c6d173d78d0a69599b42f60c7a53101e585707f58fa0b010e/meta?v=052248399b64cd6c",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "052248399b64cd6c5f9f4f26f1f0f210ec15e587c4ec75b0ecb6a2c67354a67e"
+  },
+  {
+    "id": "bank-account-1-zh-kokoro-xiaoyi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4f605f7573a342ca001e6e4624ce9e52595629d27a6d4262b04404829d18d230?v=33dc3e5ee758d4a9",
+    "localPath": "/audio/bank-account-1-zh-kokoro-xiaoyi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4f605f7573a342ca001e6e4624ce9e52595629d27a6d4262b04404829d18d230/meta?v=33dc3e5ee758d4a9",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "33dc3e5ee758d4a94e253bf7736c4edfa298516b3a0609e932ed3f1b773064a2"
+  },
+  {
+    "id": "bank-account-1-zh-kokoro-v11-001",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8b811a296d100055391ffeaba43da66dc4dca6edd7f3b7e43ed55eab8d5ea11e?v=8fcb72c3f4daf0cd",
+    "localPath": "/audio/bank-account-1-zh-kokoro-v11-001.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8b811a296d100055391ffeaba43da66dc4dca6edd7f3b7e43ed55eab8d5ea11e/meta?v=8fcb72c3f4daf0cd",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "8fcb72c3f4daf0cd8038b190dd3690ebf402b0768f0168560376cfe02590fb11"
+  },
+  {
+    "id": "bank-account-1-zh-melotts",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/a240116665cf1b14b224f5b3bcb0451108766a0f3f02cd3f9742b3748b54cb76?v=766e41fff5954834",
+    "localPath": "/audio/bank-account-1-zh-melotts.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/a240116665cf1b14b224f5b3bcb0451108766a0f3f02cd3f9742b3748b54cb76/meta?v=766e41fff5954834",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "766e41fff5954834cdc7726a57ba5e8db49d3f63e1bc9f75e12548908d3f1707"
+  },
+  {
+    "id": "four-or-ten-5-zh-kokoro-yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/69519b8e70134aed096c2bb02b19ebdab83996cb48b5797e8ea4928c15418bd9?v=dc530474ce981d4f",
+    "localPath": "/audio/four-or-ten-5-zh-kokoro-yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/69519b8e70134aed096c2bb02b19ebdab83996cb48b5797e8ea4928c15418bd9/meta?v=dc530474ce981d4f",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "dc530474ce981d4f50c347d8e3a43e4ae841859b3ba5e3ab8904723515bbebb8"
+  },
+  {
+    "id": "four-or-ten-5-zh-kokoro-xiaoyi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/91b21d922a4bd8aa5da40d6298ac64be076126091a247c67688a16eaffe66cd7?v=824248301a350809",
+    "localPath": "/audio/four-or-ten-5-zh-kokoro-xiaoyi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/91b21d922a4bd8aa5da40d6298ac64be076126091a247c67688a16eaffe66cd7/meta?v=824248301a350809",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "824248301a3508094c87e18594f33a785e7f49fa0861f92d4105814379aa5682"
+  },
+  {
+    "id": "four-or-ten-5-zh-kokoro-v11-001",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/7e693dfea4f636e0414323c1eac9348c83bab7b64ac1b789f6866b5d38e4cedb?v=ae9b3d1e28e1ded9",
+    "localPath": "/audio/four-or-ten-5-zh-kokoro-v11-001.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/7e693dfea4f636e0414323c1eac9348c83bab7b64ac1b789f6866b5d38e4cedb/meta?v=ae9b3d1e28e1ded9",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "ae9b3d1e28e1ded9450d3d56250fbcc5a4550b5c8b2edee869eca522be321445"
+  },
+  {
+    "id": "four-or-ten-5-zh-melotts",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/3485b5dc83aeee9bad83bc3dbd9bf21535fda28ebafd388a06a220b73239ef37?v=7833a3470bfbbe95",
+    "localPath": "/audio/four-or-ten-5-zh-melotts.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/3485b5dc83aeee9bad83bc3dbd9bf21535fda28ebafd388a06a220b73239ef37/meta?v=7833a3470bfbbe95",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "7833a3470bfbbe958d92c42e6f6429e88d7fa0942b18b2a38517d20d707cf01c"
+  },
+  {
+    "id": "taxi-6-zh-kokoro-yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/f84c0f513215b3235ee39477c641627b1d4ef77c96545e8632e762fc642e037e?v=567905de4af1a9ce",
+    "localPath": "/audio/taxi-6-zh-kokoro-yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/f84c0f513215b3235ee39477c641627b1d4ef77c96545e8632e762fc642e037e/meta?v=567905de4af1a9ce",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "567905de4af1a9cee1769d8927f94f16092a816977c5d13880f62e7603c3415e"
+  },
+  {
+    "id": "taxi-6-zh-kokoro-xiaoyi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b04dd6b3560a36238cca8542277aaac2b59f515cbf8ec20aaff78d3b1cf96f9e?v=3bb53cc68e97ee90",
+    "localPath": "/audio/taxi-6-zh-kokoro-xiaoyi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b04dd6b3560a36238cca8542277aaac2b59f515cbf8ec20aaff78d3b1cf96f9e/meta?v=3bb53cc68e97ee90",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "3bb53cc68e97ee90a1d05afade2cb1572532972eec1b1ce8e24090d682c9da96"
+  },
+  {
+    "id": "taxi-6-zh-kokoro-v11-001",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8022a06222a26be44a991e4effa76ea162ecac4169f68f50840637b85966f66e?v=d61e98b9f9199343",
+    "localPath": "/audio/taxi-6-zh-kokoro-v11-001.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8022a06222a26be44a991e4effa76ea162ecac4169f68f50840637b85966f66e/meta?v=d61e98b9f9199343",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "d61e98b9f9199343b5403f70357734bad12ae1dcf1b84abb0e00d462bb3c2a61"
+  },
+  {
+    "id": "taxi-6-zh-melotts",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6ad444a63fde159e311533c6d92ba9ae5dc24c0c481dd5841ce967b5064ba40e?v=3e3ec794f14dd530",
+    "localPath": "/audio/taxi-6-zh-melotts.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6ad444a63fde159e311533c6d92ba9ae5dc24c0c481dd5841ce967b5064ba40e/meta?v=3e3ec794f14dd530",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "3e3ec794f14dd53090fd179992ed68f92918ed8906d32837a436c99fd6937a18"
+  },
+  {
+    "id": "mountain-rubbish-6-zh-kokoro-yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/74fc104c7f847893df4e89ecc5bf249baceba0bc62ae3af87d441c5cc7965f03?v=8f577dc9693d9e3c",
+    "localPath": "/audio/mountain-rubbish-6-zh-kokoro-yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/74fc104c7f847893df4e89ecc5bf249baceba0bc62ae3af87d441c5cc7965f03/meta?v=8f577dc9693d9e3c",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "8f577dc9693d9e3c3f96a9cf427ce00626451d2a932bbbff193d2304dd24c707"
+  },
+  {
+    "id": "mountain-rubbish-6-zh-kokoro-xiaoyi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/d97e2b2fef88cb70becda877cab89216012a975664906fef55a37195c4a65782?v=39831139529e4465",
+    "localPath": "/audio/mountain-rubbish-6-zh-kokoro-xiaoyi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/d97e2b2fef88cb70becda877cab89216012a975664906fef55a37195c4a65782/meta?v=39831139529e4465",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "39831139529e446544a9f893f57dd969a6371ea2de1a3859fec680af9a640016"
+  },
+  {
+    "id": "mountain-rubbish-6-zh-kokoro-v11-001",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/070af7c812e96476387c1b2ecfea1659ba10107cbad6a2002fe2fda94850ddb2?v=5d003b3d0361163c",
+    "localPath": "/audio/mountain-rubbish-6-zh-kokoro-v11-001.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/070af7c812e96476387c1b2ecfea1659ba10107cbad6a2002fe2fda94850ddb2/meta?v=5d003b3d0361163c",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "5d003b3d0361163c3212c76e4be31efd65764050da01ae9dbd83321dfb4ea4f8"
+  },
+  {
+    "id": "mountain-rubbish-6-zh-melotts",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6dc58d8cc6bdf7e50431011041c00ee4ad5699f0c5c3039cc2120c01b24909c1?v=ae5c31d7df1992c7",
+    "localPath": "/audio/mountain-rubbish-6-zh-melotts.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6dc58d8cc6bdf7e50431011041c00ee4ad5699f0c5c3039cc2120c01b24909c1/meta?v=ae5c31d7df1992c7",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "ae5c31d7df1992c7107adb10a5609def9aaf5f43c68a62981973495a1522acc1"
+  },
+  {
+    "id": "reunion-12-zh-kokoro-yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc7ce4a67ce3f8e7eba51e198414b3372d8d94d44e2367e668189c9ea6ae6251?v=81dfa00b05047ac3",
+    "localPath": "/audio/reunion-12-zh-kokoro-yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc7ce4a67ce3f8e7eba51e198414b3372d8d94d44e2367e668189c9ea6ae6251/meta?v=81dfa00b05047ac3",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "81dfa00b05047ac3dffae402cf06bf3d5e569256d4875be8710dfc2507ccc3ad"
+  },
+  {
+    "id": "reunion-12-zh-kokoro-xiaoyi",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/9a6859596cd02219777081d1942b0f08e9410468ecb71483cd251969a1f9545b?v=94a9cb5e7741d906",
+    "localPath": "/audio/reunion-12-zh-kokoro-xiaoyi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/9a6859596cd02219777081d1942b0f08e9410468ecb71483cd251969a1f9545b/meta?v=94a9cb5e7741d906",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "94a9cb5e7741d9067023cc489c6630940c40c1d5464156975403329769c10141"
+  },
+  {
+    "id": "reunion-12-zh-kokoro-v11-001",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc622d65e78ef46ae84a71dcde8b4e7305f8c156295196f25627ab8f13862b44?v=a5e5854ddfbf024b",
+    "localPath": "/audio/reunion-12-zh-kokoro-v11-001.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc622d65e78ef46ae84a71dcde8b4e7305f8c156295196f25627ab8f13862b44/meta?v=a5e5854ddfbf024b",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "a5e5854ddfbf024b3dc8db8ab34c6f268f84b0e42bfb339db289cd3f80cc81f2"
+  },
+  {
+    "id": "reunion-12-zh-melotts",
+    "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b01c9afa208e7dad418419e63f277da495aafe788352e24b3703363e0ad05cd0?v=d7659346b5b017cc",
+    "localPath": "/audio/reunion-12-zh-melotts.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b01c9afa208e7dad418419e63f277da495aafe788352e24b3703363e0ad05cd0/meta?v=d7659346b5b017cc",
+    "sourceLabel": "Sayback · published recording",
+    "kind": "production",
+    "expectedSha256": "d7659346b5b017cce7e89605c74900f38511cd14016c62090f40c018b6df1aef"
+  },
+  {
+    "id": "dialogue-zf_xiaobei",
+    "url": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9b68444e10d579739fc020fe09d0c22b200bafc13678332f185faa4a3d43fe5c?v=39b3deea7d7de0c6",
+    "localPath": "/audio/dialogue-zf_xiaobei.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9b68444e10d579739fc020fe09d0c22b200bafc13678332f185faa4a3d43fe5c/meta?v=39b3deea7d7de0c6",
+    "sourceLabel": "Dialogue · published recording",
+    "kind": "production",
+    "expectedSha256": "39b3deea7d7de0c6bcbdf09a244520902d5c53476e640263c39aa901ec110826"
+  },
+  {
+    "id": "dialogue-zf_xiaobei-bundled",
+    "url": "https://dialogue.freeappstore.online/audio/zh/154dd62d.mp3",
+    "localPath": "/audio/dialogue-zf_xiaobei-bundled.mp3",
+    "sourceUrl": "https://dialogue.freeappstore.online/audio/zh/154dd62d.mp3",
+    "sourceLabel": "Dialogue · bundled fallback",
+    "kind": "production",
+    "expectedSha256": null
+  },
+  {
+    "id": "dialogue-zm_yunxi",
+    "url": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9364f5e94911e6b22e63fff6c12982b41818bd69a1ef7b2e63f58428b0b13070?v=44a00cd5d39ddeb7",
+    "localPath": "/audio/dialogue-zm_yunxi.m4a",
+    "sourceUrl": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9364f5e94911e6b22e63fff6c12982b41818bd69a1ef7b2e63f58428b0b13070/meta?v=44a00cd5d39ddeb7",
+    "sourceLabel": "Dialogue · published recording",
+    "kind": "production",
+    "expectedSha256": "44a00cd5d39ddeb77eca56e8fc3288ec861ceeeb15113141b3ba581d88e74387"
+  },
+  {
+    "id": "dialogue-zm_yunxi-bundled",
+    "url": "https://dialogue.freeappstore.online/audio/zh/f7dc6f27.mp3",
+    "localPath": "/audio/dialogue-zm_yunxi-bundled.mp3",
+    "sourceUrl": "https://dialogue.freeappstore.online/audio/zh/f7dc6f27.mp3",
+    "sourceLabel": "Dialogue · bundled fallback",
+    "kind": "production",
+    "expectedSha256": null
+  },
+  {
+    "id": "hanzi-human-4e00",
+    "url": "https://hanzi-practice.freeappstore.online/audio/v2/4e00.mp3",
+    "localPath": "/audio/hanzi-human-4e00.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+    "kind": "production",
+    "expectedSha256": "9e57e41ab70dbab41798543662210ede883b51e0923f004991b553d8a3ef46f0"
+  },
+  {
+    "id": "hanzi-kokoro-4e00",
+    "url": "https://hanzi-practice.freeappstore.online/audio/kokoro/4e00.mp3",
+    "localPath": "/audio/hanzi-kokoro-4e00.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · experimental TTS",
+    "kind": "production",
+    "expectedSha256": "dd2607d769b62d9e198effb8aa3efd9bb9e0048621d42a6b95a15d163f1b6319"
+  },
+  {
+    "id": "hanzi-human-4e8c",
+    "url": "https://hanzi-practice.freeappstore.online/audio/v2/4e8c.mp3",
+    "localPath": "/audio/hanzi-human-4e8c.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+    "kind": "production",
+    "expectedSha256": "1da04dae39d4b6cc4be75b22aec159a861b63a753ad72d361456769f3cb5b8eb"
+  },
+  {
+    "id": "hanzi-kokoro-4e8c",
+    "url": "https://hanzi-practice.freeappstore.online/audio/kokoro/4e8c.mp3",
+    "localPath": "/audio/hanzi-kokoro-4e8c.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · experimental TTS",
+    "kind": "production",
+    "expectedSha256": "7f3bea6d33f71c418765b9b52ade248406a9e5d0f3e2422ceca0794a2f4b1612"
+  },
+  {
+    "id": "hanzi-human-4e94",
+    "url": "https://hanzi-practice.freeappstore.online/audio/v2/4e94.mp3",
+    "localPath": "/audio/hanzi-human-4e94.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+    "kind": "production",
+    "expectedSha256": "292d8258c05b46ef96fc0b3cd53929621d2d3e7abb6bee704e1b91262322bc18"
+  },
+  {
+    "id": "hanzi-kokoro-4e94",
+    "url": "https://hanzi-practice.freeappstore.online/audio/kokoro/4e94.mp3",
+    "localPath": "/audio/hanzi-kokoro-4e94.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · experimental TTS",
+    "kind": "production",
+    "expectedSha256": "d21633717199428b304579887fd37d88097ad7d0adfdedfd515ab84cf39e7a64"
+  },
+  {
+    "id": "hanzi-human-5341",
+    "url": "https://hanzi-practice.freeappstore.online/audio/v2/5341.mp3",
+    "localPath": "/audio/hanzi-human-5341.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+    "kind": "production",
+    "expectedSha256": "19fc6763b1f574f4a5c39a1f5a58b341255107b3bdf9fdbdde1455c6c948b501"
+  },
+  {
+    "id": "hanzi-kokoro-5341",
+    "url": "https://hanzi-practice.freeappstore.online/audio/kokoro/5341.mp3",
+    "localPath": "/audio/hanzi-kokoro-5341.mp3",
+    "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+    "sourceLabel": "Hanzi Practice · experimental TTS",
+    "kind": "production",
+    "expectedSha256": "cdeffe4b442de53be70776848d54ab95dd39ffc32c2d0864ba656cda21076078"
+  },
+  {
+    "id": "chat-greeting",
+    "localPath": "/audio/chat-greeting.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+    "kind": "reproduced",
+    "sha256": "e10813d9e3c40d210f411725d4699d4580743192fa6c19498d69be4b63e2b8d3"
+  },
+  {
+    "id": "espeak-greeting",
+    "localPath": "/audio/espeak-greeting.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+    "kind": "reproduced",
+    "sha256": "ba355b0f8d8031e6031a41a9fde163d39d7fe8b2286dcfb5574b173602b40fbc"
+  },
+  {
+    "id": "chat-doctor",
+    "localPath": "/audio/chat-doctor.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+    "kind": "reproduced",
+    "sha256": "40f03ad084e77d3b2d22d68f617ee756963ceb4858c4c714e109a4e562e2e456"
+  },
+  {
+    "id": "espeak-doctor",
+    "localPath": "/audio/espeak-doctor.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+    "kind": "reproduced",
+    "sha256": "52e27f15890dc4b52345e19bad80abdc090b73376ae5bfa8af75c9298062e370"
+  },
+  {
+    "id": "chat-narration",
+    "localPath": "/audio/chat-narration.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+    "kind": "reproduced",
+    "sha256": "f29ec9776cd61a738d0344c58248525d93af821be2d510f71d59c7f12bf1f7e1"
+  },
+  {
+    "id": "espeak-narration",
+    "localPath": "/audio/espeak-narration.wav",
+    "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+    "kind": "reproduced",
+    "sha256": "55ac454dec826a905ea9020b5110f300397454b8023c0f3d5d4b23f9c756e854"
+  }
+]

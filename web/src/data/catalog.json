@@ -1,0 +1,1046 @@
+{
+  "updatedAt": "2026-12-17",
+  "models": [
+    {
+      "id": "zh-kokoro-yunxi",
+      "name": "Kokoro · Yunxi",
+      "version": "v1.0",
+      "voice": "zm_yunxi",
+      "description": "Published Sayback recording. Apache-2.0 (Kokoro) or MIT (MeloTTS); platform sherpa-onnx rendering.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "fleet": [
+        "Sayback",
+        "Language Practice",
+        "Dialogue"
+      ]
+    },
+    {
+      "id": "zh-kokoro-xiaoyi",
+      "name": "Kokoro · Xiaoyi",
+      "version": "v1.0",
+      "voice": "zf_xiaoyi",
+      "description": "Published Sayback recording. Apache-2.0 (Kokoro) or MIT (MeloTTS); platform sherpa-onnx rendering.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "fleet": [
+        "Sayback"
+      ]
+    },
+    {
+      "id": "zh-kokoro-v11-001",
+      "name": "Kokoro Chinese · 001",
+      "version": "v1.1-zh",
+      "voice": "zf_001",
+      "description": "Published Sayback recording. Apache-2.0 (Kokoro) or MIT (MeloTTS); platform sherpa-onnx rendering.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "fleet": [
+        "Sayback"
+      ]
+    },
+    {
+      "id": "zh-melotts",
+      "name": "MeloTTS",
+      "version": "zh_en",
+      "voice": "melo",
+      "description": "Published Sayback recording. Apache-2.0 (Kokoro) or MIT (MeloTTS); platform sherpa-onnx rendering.",
+      "sourceUrl": "https://huggingface.co/myshell-ai/MeloTTS-Chinese",
+      "fleet": [
+        "Sayback"
+      ]
+    },
+    {
+      "id": "dialogue-zf_xiaobei",
+      "name": "Kokoro · Xiaobei",
+      "version": "v1.0",
+      "voice": "zf_xiaobei",
+      "description": "Published Dialogue recording from the platform sherpa-onnx path. Synthetic and unreviewed.",
+      "sourceUrl": "https://github.com/freeappstore-online/dialogue/blob/main/web/src/dialogue/AUDIO.md",
+      "fleet": [
+        "Dialogue"
+      ]
+    },
+    {
+      "id": "dialogue-zf_xiaobei-bundled",
+      "name": "Kokoro · Xiaobei (bundled)",
+      "version": "v1.0",
+      "voice": "zf_xiaobei",
+      "description": "Bundled fallback uses the older kokoro-onnx cmn/espeak frontend. A different pronunciation path from the platform recording.",
+      "sourceUrl": "https://github.com/freeappstore-online/dialogue/blob/main/scripts/generate-audio.py",
+      "fleet": [
+        "Dialogue"
+      ]
+    },
+    {
+      "id": "dialogue-zm_yunxi",
+      "name": "Kokoro · Yunxi",
+      "version": "v1.0",
+      "voice": "zm_yunxi",
+      "description": "Published Dialogue recording from the platform sherpa-onnx path. Synthetic and unreviewed.",
+      "sourceUrl": "https://github.com/freeappstore-online/dialogue/blob/main/web/src/dialogue/AUDIO.md",
+      "fleet": [
+        "Dialogue"
+      ]
+    },
+    {
+      "id": "dialogue-zm_yunxi-bundled",
+      "name": "Kokoro · Yunxi (bundled)",
+      "version": "v1.0",
+      "voice": "zm_yunxi",
+      "description": "Bundled fallback uses the older kokoro-onnx cmn/espeak frontend. A different pronunciation path from the platform recording.",
+      "sourceUrl": "https://github.com/freeappstore-online/dialogue/blob/main/scripts/generate-audio.py",
+      "fleet": [
+        "Dialogue"
+      ]
+    },
+    {
+      "id": "hanzi-human",
+      "name": "Human reference",
+      "version": "Mandarin Audio Pack 1.0.0",
+      "voice": "Yue Tan",
+      "description": "Human recordings, used first in Hanzi Practice. © 2009 Yue Tan · CC BY-SA 3.0 US. Not a TTS model.",
+      "sourceUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+      "fleet": [
+        "Hanzi Practice"
+      ]
+    },
+    {
+      "id": "hanzi-kokoro",
+      "name": "Kokoro Chinese · isolated character",
+      "version": "v1.1-zh",
+      "voice": "zf_001",
+      "description": "Optional experimental Hanzi clips, speed 0.85. Previous native-speaker feedback was negative; included as a shipped reference, not a validated teaching voice. Apache-2.0.",
+      "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+      "fleet": [
+        "Hanzi Practice"
+      ]
+    },
+    {
+      "id": "chat-kokoro",
+      "name": "Kokoro Chinese · browser frontend",
+      "version": "v1.1-zh q8",
+      "voice": "zf_001",
+      "description": "Reproduced from Chinese Chat’s exact local source worker: custom pinyin-pro/zhuyin frontend, WASM q8, speed 0.9, 24 kHz. Not a captured production recording. Model revision 6cc0f0d2ebe369a68b0df87c2b65c1af8c0ac3e3. Apache-2.0.",
+      "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+      "fleet": [
+        "Chinese Chat",
+        "HanDict"
+      ]
+    },
+    {
+      "id": "reader-espeak",
+      "name": "eSpeak NG · offline Mandarin",
+      "version": "1.49.1",
+      "voice": "zh",
+      "description": "Reproduced from Reader’s bundled unmodified worker, voice zh, rate 165, 22050 Hz. Formant synthesis; not a neural model. GPL-3.0-or-later worker; source notices retained.",
+      "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+      "fleet": [
+        "Chinese Reader"
+      ]
+    },
+    {
+      "id": "en-kokoro-heart",
+      "name": "Kokoro",
+      "version": "v1.0",
+      "voice": "af_heart",
+      "description": "Published fleet recording. Voice and text match the Sayback app, including repair-set overrides.",
+      "sourceUrl": "https://github.com/freeappstore-online/sayback/blob/main/web/src/audio/config.json",
+      "fleet": [
+        "Sayback",
+        "Books"
+      ]
+    },
+    {
+      "id": "en-kokoro-michael",
+      "name": "Kokoro",
+      "version": "v1.0",
+      "voice": "am_michael",
+      "description": "Published fleet recording. Voice and text match the Sayback app, including repair-set overrides.",
+      "sourceUrl": "https://github.com/freeappstore-online/sayback/blob/main/web/src/audio/config.json",
+      "fleet": [
+        "Sayback"
+      ]
+    },
+    {
+      "id": "official-kokoro-v1-heart",
+      "name": "Kokoro",
+      "version": "v1.0",
+      "voice": "af_heart",
+      "description": "Official sherpa-onnx demo; distinct from the production Sayback renderer.",
+      "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/kokoro.html"
+    },
+    {
+      "id": "official-matcha-ljs",
+      "name": "Matcha-TTS",
+      "version": "icefall en_US ljspeech",
+      "voice": "LJSpeech female",
+      "description": "Official English Matcha demo with HiFi-GAN vocoder. Reference only; not used in fleet. LJSpeech recordings are public domain.",
+      "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html"
+    },
+    {
+      "id": "official-piper-glados",
+      "name": "Piper / VITS",
+      "version": "en_US-glados",
+      "voice": "glados",
+      "description": "Official sherpa-onnx VITS/Piper demo; a stylized voice, so voice character affects comparisons.",
+      "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html"
+    },
+    {
+      "id": "official-vits-ljs",
+      "name": "VITS",
+      "version": "ljspeech",
+      "voice": "LJSpeech female",
+      "description": "Official sherpa-onnx VITS demo. Reference only; not used in fleet.",
+      "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html"
+    },
+    {
+      "id": "official-piper-lessac",
+      "name": "Piper / VITS",
+      "version": "en_US-lessac-medium",
+      "voice": "lessac",
+      "description": "Official sherpa-onnx Piper demo. Different voice from LJSpeech VITS; comparisons include voice as well as model.",
+      "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html"
+    },
+    {
+      "id": "official-piper-es-es-davefx-medium",
+      "name": "Piper / VITS",
+      "version": "es_ES-davefx-medium",
+      "voice": "davefx · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#es_ES-davefx-medium",
+      "license": "CC0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/es/es_ES/davefx/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-es-es-sharvard-medium",
+      "name": "Piper / VITS",
+      "version": "es_ES-sharvard-medium",
+      "voice": "sharvard · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC BY 3.0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#es_ES-sharvard-medium",
+      "license": "CC BY 3.0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/es/es_ES/sharvard/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-fr-fr-siwis-medium",
+      "name": "Piper / VITS",
+      "version": "fr_FR-siwis-medium",
+      "voice": "siwis · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC BY 4.0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#fr_FR-siwis-medium",
+      "license": "CC BY 4.0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/fr/fr_FR/siwis/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-fr-fr-mls-medium",
+      "name": "Piper / VITS",
+      "version": "fr_FR-mls-medium",
+      "voice": "mls · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC BY 4.0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#fr_FR-mls-medium",
+      "license": "CC BY 4.0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/fr/fr_FR/mls/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-pt-br-faber-medium",
+      "name": "Piper / VITS",
+      "version": "pt_BR-faber-medium",
+      "voice": "faber · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#pt_BR-faber-medium",
+      "license": "CC0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/pt/pt_BR/faber/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-pt-br-cadu-medium",
+      "name": "Piper / VITS",
+      "version": "pt_BR-cadu-medium",
+      "voice": "cadu · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#pt_BR-cadu-medium",
+      "license": "CC0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/pt/pt_BR/cadu/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-ru-ru-denis-medium",
+      "name": "Piper / VITS",
+      "version": "ru_RU-denis-medium",
+      "voice": "denis · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#ru_RU-denis-medium",
+      "license": "CC0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/ru/ru_RU/denis/medium/MODEL_CARD"
+    },
+    {
+      "id": "official-piper-ru-ru-dmitri-medium",
+      "name": "Piper / VITS",
+      "version": "ru_RU-dmitri-medium",
+      "voice": "dmitri · speaker 0",
+      "description": "Official Piper voice sample. Training-data license recorded by the model card: CC0. This is a reference voice, not installed in our fleet.",
+      "sourceUrl": "https://rhasspy.github.io/piper-samples/#ru_RU-dmitri-medium",
+      "license": "CC0",
+      "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/ru/ru_RU/dmitri/medium/MODEL_CARD"
+    }
+  ],
+  "languages": [
+    {
+      "id": "zh",
+      "name": "Chinese · Mandarin",
+      "locale": "zh-CN",
+      "samples": [
+        {
+          "id": "bank-account-1",
+          "text": "你好，我想开一个银行账户。",
+          "translation": "Hello, I would like to open a bank account",
+          "pinyin": "nǐ hǎo, wǒ xiǎng kāi yí ge yínháng zhànghù.",
+          "notes": "The same text in four published voices. Original recordings and loudness are preserved; compare at the same playback speed.",
+          "clips": [
+            {
+              "id": "bank-account-1-zh-kokoro-yunxi",
+              "modelId": "zh-kokoro-yunxi",
+              "url": "/audio/bank-account-1-zh-kokoro-yunxi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4426a0f8bd21a50c6d173d78d0a69599b42f60c7a53101e585707f58fa0b010e/meta?v=052248399b64cd6c",
+              "kind": "production"
+            },
+            {
+              "id": "bank-account-1-zh-kokoro-xiaoyi",
+              "modelId": "zh-kokoro-xiaoyi",
+              "url": "/audio/bank-account-1-zh-kokoro-xiaoyi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4f605f7573a342ca001e6e4624ce9e52595629d27a6d4262b04404829d18d230/meta?v=33dc3e5ee758d4a9",
+              "kind": "production"
+            },
+            {
+              "id": "bank-account-1-zh-kokoro-v11-001",
+              "modelId": "zh-kokoro-v11-001",
+              "url": "/audio/bank-account-1-zh-kokoro-v11-001.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8b811a296d100055391ffeaba43da66dc4dca6edd7f3b7e43ed55eab8d5ea11e/meta?v=8fcb72c3f4daf0cd",
+              "kind": "production"
+            },
+            {
+              "id": "bank-account-1-zh-melotts",
+              "modelId": "zh-melotts",
+              "url": "/audio/bank-account-1-zh-melotts.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/a240116665cf1b14b224f5b3bcb0451108766a0f3f02cd3f9742b3748b54cb76/meta?v=766e41fff5954834",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "four-or-ten-5",
+          "text": "不是十个，是四个！",
+          "translation": "Not ten, four!",
+          "pinyin": "bú shì shí ge, shì sì ge!",
+          "notes": "The same text in four published voices. Original recordings and loudness are preserved; compare at the same playback speed.",
+          "clips": [
+            {
+              "id": "four-or-ten-5-zh-kokoro-yunxi",
+              "modelId": "zh-kokoro-yunxi",
+              "url": "/audio/four-or-ten-5-zh-kokoro-yunxi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/69519b8e70134aed096c2bb02b19ebdab83996cb48b5797e8ea4928c15418bd9/meta?v=dc530474ce981d4f",
+              "kind": "production"
+            },
+            {
+              "id": "four-or-ten-5-zh-kokoro-xiaoyi",
+              "modelId": "zh-kokoro-xiaoyi",
+              "url": "/audio/four-or-ten-5-zh-kokoro-xiaoyi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/91b21d922a4bd8aa5da40d6298ac64be076126091a247c67688a16eaffe66cd7/meta?v=824248301a350809",
+              "kind": "production"
+            },
+            {
+              "id": "four-or-ten-5-zh-kokoro-v11-001",
+              "modelId": "zh-kokoro-v11-001",
+              "url": "/audio/four-or-ten-5-zh-kokoro-v11-001.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/7e693dfea4f636e0414323c1eac9348c83bab7b64ac1b789f6866b5d38e4cedb/meta?v=ae9b3d1e28e1ded9",
+              "kind": "production"
+            },
+            {
+              "id": "four-or-ten-5-zh-melotts",
+              "modelId": "zh-melotts",
+              "url": "/audio/four-or-ten-5-zh-melotts.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/3485b5dc83aeee9bad83bc3dbd9bf21535fda28ebafd388a06a220b73239ef37/meta?v=7833a3470bfbbe95",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "taxi-6",
+          "text": "好的，一共一百零五块。",
+          "translation": "All right, one hundred and five yuan in total",
+          "pinyin": "hǎo de, yígòng yì bǎi líng wǔ kuài.",
+          "notes": "The same text in four published voices. Original recordings and loudness are preserved; compare at the same playback speed.",
+          "clips": [
+            {
+              "id": "taxi-6-zh-kokoro-yunxi",
+              "modelId": "zh-kokoro-yunxi",
+              "url": "/audio/taxi-6-zh-kokoro-yunxi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/f84c0f513215b3235ee39477c641627b1d4ef77c96545e8632e762fc642e037e/meta?v=567905de4af1a9ce",
+              "kind": "production"
+            },
+            {
+              "id": "taxi-6-zh-kokoro-xiaoyi",
+              "modelId": "zh-kokoro-xiaoyi",
+              "url": "/audio/taxi-6-zh-kokoro-xiaoyi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b04dd6b3560a36238cca8542277aaac2b59f515cbf8ec20aaff78d3b1cf96f9e/meta?v=3bb53cc68e97ee90",
+              "kind": "production"
+            },
+            {
+              "id": "taxi-6-zh-kokoro-v11-001",
+              "modelId": "zh-kokoro-v11-001",
+              "url": "/audio/taxi-6-zh-kokoro-v11-001.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8022a06222a26be44a991e4effa76ea162ecac4169f68f50840637b85966f66e/meta?v=d61e98b9f9199343",
+              "kind": "production"
+            },
+            {
+              "id": "taxi-6-zh-melotts",
+              "modelId": "zh-melotts",
+              "url": "/audio/taxi-6-zh-melotts.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6ad444a63fde159e311533c6d92ba9ae5dc24c0c481dd5841ce967b5064ba40e/meta?v=3e3ec794f14dd530",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "mountain-rubbish-6",
+          "text": "话是这样说，可是垃圾桶会引来动物。最好的办法是自己带下山。",
+          "translation": "True, but bins attract animals. The best way is to carry it down yourself",
+          "pinyin": "huà shì zhèyàng shuō, kěshì lājītǒng huì yǐnlái dòngwù. zuì hǎo de bànfǎ shì zìjǐ dài xià shān.",
+          "notes": "The same text in four published voices. Original recordings and loudness are preserved; compare at the same playback speed.",
+          "clips": [
+            {
+              "id": "mountain-rubbish-6-zh-kokoro-yunxi",
+              "modelId": "zh-kokoro-yunxi",
+              "url": "/audio/mountain-rubbish-6-zh-kokoro-yunxi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/74fc104c7f847893df4e89ecc5bf249baceba0bc62ae3af87d441c5cc7965f03/meta?v=8f577dc9693d9e3c",
+              "kind": "production"
+            },
+            {
+              "id": "mountain-rubbish-6-zh-kokoro-xiaoyi",
+              "modelId": "zh-kokoro-xiaoyi",
+              "url": "/audio/mountain-rubbish-6-zh-kokoro-xiaoyi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/d97e2b2fef88cb70becda877cab89216012a975664906fef55a37195c4a65782/meta?v=39831139529e4465",
+              "kind": "production"
+            },
+            {
+              "id": "mountain-rubbish-6-zh-kokoro-v11-001",
+              "modelId": "zh-kokoro-v11-001",
+              "url": "/audio/mountain-rubbish-6-zh-kokoro-v11-001.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/070af7c812e96476387c1b2ecfea1659ba10107cbad6a2002fe2fda94850ddb2/meta?v=5d003b3d0361163c",
+              "kind": "production"
+            },
+            {
+              "id": "mountain-rubbish-6-zh-melotts",
+              "modelId": "zh-melotts",
+              "url": "/audio/mountain-rubbish-6-zh-melotts.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/6dc58d8cc6bdf7e50431011041c00ee4ad5699f0c5c3039cc2120c01b24909c1/meta?v=ae5c31d7df1992c7",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "reunion-12",
+          "text": "是啊，岁月不饶人。不过老朋友永远是老朋友。",
+          "translation": "Yes, time waits for no one. But old friends are always old friends",
+          "pinyin": "shì a, suìyuè bù ráo rén. búguò lǎo péngyou yǒngyuǎn shì lǎo péngyou.",
+          "notes": "The same text in four published voices. Original recordings and loudness are preserved; compare at the same playback speed.",
+          "clips": [
+            {
+              "id": "reunion-12-zh-kokoro-yunxi",
+              "modelId": "zh-kokoro-yunxi",
+              "url": "/audio/reunion-12-zh-kokoro-yunxi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc7ce4a67ce3f8e7eba51e198414b3372d8d94d44e2367e668189c9ea6ae6251/meta?v=81dfa00b05047ac3",
+              "kind": "production"
+            },
+            {
+              "id": "reunion-12-zh-kokoro-xiaoyi",
+              "modelId": "zh-kokoro-xiaoyi",
+              "url": "/audio/reunion-12-zh-kokoro-xiaoyi.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/9a6859596cd02219777081d1942b0f08e9410468ecb71483cd251969a1f9545b/meta?v=94a9cb5e7741d906",
+              "kind": "production"
+            },
+            {
+              "id": "reunion-12-zh-kokoro-v11-001",
+              "modelId": "zh-kokoro-v11-001",
+              "url": "/audio/reunion-12-zh-kokoro-v11-001.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bc622d65e78ef46ae84a71dcde8b4e7305f8c156295196f25627ab8f13862b44/meta?v=a5e5854ddfbf024b",
+              "kind": "production"
+            },
+            {
+              "id": "reunion-12-zh-melotts",
+              "modelId": "zh-melotts",
+              "url": "/audio/reunion-12-zh-melotts.m4a",
+              "sourceLabel": "Sayback · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/b01c9afa208e7dad418419e63f277da495aafe788352e24b3703363e0ad05cd0/meta?v=d7659346b5b017cc",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-154dd62d",
+          "text": "欢迎光临！请问几位？",
+          "translation": "Welcome! How many people?",
+          "pinyin": "Huānyíng guānglín! Qǐngwèn jǐ wèi?",
+          "notes": "Compare the published platform path with the app’s bundled fallback. Same weights/voice can sound different with another pronunciation frontend.",
+          "clips": [
+            {
+              "id": "dialogue-zf_xiaobei",
+              "modelId": "dialogue-zf_xiaobei",
+              "url": "/audio/dialogue-zf_xiaobei.m4a",
+              "sourceLabel": "Dialogue · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9b68444e10d579739fc020fe09d0c22b200bafc13678332f185faa4a3d43fe5c/meta?v=39b3deea7d7de0c6",
+              "kind": "production"
+            },
+            {
+              "id": "dialogue-zf_xiaobei-bundled",
+              "modelId": "dialogue-zf_xiaobei-bundled",
+              "url": "/audio/dialogue-zf_xiaobei-bundled.mp3",
+              "sourceLabel": "Dialogue · bundled fallback",
+              "sourceUrl": "https://dialogue.freeappstore.online/audio/zh/154dd62d.mp3",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-f7dc6f27",
+          "text": "我们两个人。",
+          "translation": "Two of us",
+          "pinyin": "Wǒmen liǎng ge rén.",
+          "notes": "Compare the published platform path with the app’s bundled fallback. Same weights/voice can sound different with another pronunciation frontend.",
+          "clips": [
+            {
+              "id": "dialogue-zm_yunxi",
+              "modelId": "dialogue-zm_yunxi",
+              "url": "/audio/dialogue-zm_yunxi.m4a",
+              "sourceLabel": "Dialogue · published recording",
+              "sourceUrl": "https://api.freeappstore.online/v1/apps/dialogue/generation/artifacts/9364f5e94911e6b22e63fff6c12982b41818bd69a1ef7b2e63f58428b0b13070/meta?v=44a00cd5d39ddeb7",
+              "kind": "production"
+            },
+            {
+              "id": "dialogue-zm_yunxi-bundled",
+              "modelId": "dialogue-zm_yunxi-bundled",
+              "url": "/audio/dialogue-zm_yunxi-bundled.mp3",
+              "sourceLabel": "Dialogue · bundled fallback",
+              "sourceUrl": "https://dialogue.freeappstore.online/audio/zh/f7dc6f27.mp3",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "hanzi-4e00",
+          "text": "一",
+          "translation": "one",
+          "pinyin": "yī",
+          "notes": "Isolated character reference. Human: Yue Tan, © 2009, CC BY-SA 3.0 US. Kokoro is an optional experimental clip; this is not a narration benchmark.",
+          "clips": [
+            {
+              "id": "hanzi-human-4e00",
+              "modelId": "hanzi-human",
+              "url": "/audio/hanzi-human-4e00.mp3",
+              "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            },
+            {
+              "id": "hanzi-kokoro-4e00",
+              "modelId": "hanzi-kokoro",
+              "url": "/audio/hanzi-kokoro-4e00.mp3",
+              "sourceLabel": "Hanzi Practice · experimental TTS",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "hanzi-4e8c",
+          "text": "二",
+          "translation": "two",
+          "pinyin": "èr",
+          "notes": "Isolated character reference. Human: Yue Tan, © 2009, CC BY-SA 3.0 US. Kokoro is an optional experimental clip; this is not a narration benchmark.",
+          "clips": [
+            {
+              "id": "hanzi-human-4e8c",
+              "modelId": "hanzi-human",
+              "url": "/audio/hanzi-human-4e8c.mp3",
+              "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            },
+            {
+              "id": "hanzi-kokoro-4e8c",
+              "modelId": "hanzi-kokoro",
+              "url": "/audio/hanzi-kokoro-4e8c.mp3",
+              "sourceLabel": "Hanzi Practice · experimental TTS",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "hanzi-4e94",
+          "text": "五",
+          "translation": "five",
+          "pinyin": "wǔ",
+          "notes": "Isolated character reference. Human: Yue Tan, © 2009, CC BY-SA 3.0 US. Kokoro is an optional experimental clip; this is not a narration benchmark.",
+          "clips": [
+            {
+              "id": "hanzi-human-4e94",
+              "modelId": "hanzi-human",
+              "url": "/audio/hanzi-human-4e94.mp3",
+              "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            },
+            {
+              "id": "hanzi-kokoro-4e94",
+              "modelId": "hanzi-kokoro",
+              "url": "/audio/hanzi-kokoro-4e94.mp3",
+              "sourceLabel": "Hanzi Practice · experimental TTS",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "hanzi-5341",
+          "text": "十",
+          "translation": "ten",
+          "pinyin": "shí",
+          "notes": "Isolated character reference. Human: Yue Tan, © 2009, CC BY-SA 3.0 US. Kokoro is an optional experimental clip; this is not a narration benchmark.",
+          "clips": [
+            {
+              "id": "hanzi-human-5341",
+              "modelId": "hanzi-human",
+              "url": "/audio/hanzi-human-5341.mp3",
+              "sourceLabel": "Hanzi Practice · human · Yue Tan · CC BY-SA 3.0 US",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            },
+            {
+              "id": "hanzi-kokoro-5341",
+              "modelId": "hanzi-kokoro",
+              "url": "/audio/hanzi-kokoro-5341.mp3",
+              "sourceLabel": "Hanzi Practice · experimental TTS",
+              "sourceUrl": "https://github.com/freeappstore-online/hanzi-practice/blob/main/docs/audio.md",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "frontend-greeting",
+          "text": "你好",
+          "translation": "Hello.",
+          "notes": "Same text through two actual fleet synthesis paths, reproduced locally for comparison. English is a translation of the intended text, not a transcript or certification of the audio.",
+          "clips": [
+            {
+              "id": "chat-greeting",
+              "modelId": "chat-kokoro",
+              "url": "/audio/chat-greeting.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+              "kind": "reproduced"
+            },
+            {
+              "id": "espeak-greeting",
+              "modelId": "reader-espeak",
+              "url": "/audio/espeak-greeting.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+              "kind": "reproduced"
+            }
+          ]
+        },
+        {
+          "id": "frontend-doctor",
+          "text": "我需要医生",
+          "translation": "I need a doctor.",
+          "notes": "Same text through two actual fleet synthesis paths, reproduced locally for comparison. English is a translation of the intended text, not a transcript or certification of the audio.",
+          "clips": [
+            {
+              "id": "chat-doctor",
+              "modelId": "chat-kokoro",
+              "url": "/audio/chat-doctor.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+              "kind": "reproduced"
+            },
+            {
+              "id": "espeak-doctor",
+              "modelId": "reader-espeak",
+              "url": "/audio/espeak-doctor.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+              "kind": "reproduced"
+            }
+          ]
+        },
+        {
+          "id": "frontend-narration",
+          "text": "今天早上，小王走进银行。他想了想，笑着说：“没关系，我们明天再来。”",
+          "translation": "This morning, Xiao Wang walked into the bank. He thought for a moment, then smiled and said, “It’s all right. We’ll come back tomorrow.”",
+          "notes": "Same text through two actual fleet synthesis paths, reproduced locally for comparison. English is a translation of the intended text, not a transcript or certification of the audio.",
+          "clips": [
+            {
+              "id": "chat-narration",
+              "modelId": "chat-kokoro",
+              "url": "/audio/chat-narration.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-chat/blob/62210fb12d60ab7b42bfb00648a4db87b55ca460/web/src/voice.worker.ts",
+              "kind": "reproduced"
+            },
+            {
+              "id": "espeak-narration",
+              "modelId": "reader-espeak",
+              "url": "/audio/espeak-narration.wav",
+              "sourceLabel": "App worker · reproduced locally for this comparison",
+              "sourceUrl": "https://github.com/freeappstore-online/chinese-reader/blob/a2cd496d3f4d9e581a0c11f096288e36391d24fb/web/src/offlineSpeech.ts",
+              "kind": "reproduced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "locale": "en-US",
+      "samples": [
+        {
+          "id": "en-bank-account-1",
+          "text": "Hello, I would like to open a bank account",
+          "translation": "Hello, I would like to open a bank account",
+          "notes": "Existing fleet recording. Chinese version of this same passage is available under Mandarin.",
+          "clips": [
+            {
+              "id": "bank-account-1-en-kokoro-heart",
+              "modelId": "en-kokoro-heart",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/bb555924c3f05a9f81de74b4955fe503b490765dbf0552056990316b55dc6816?v=a0f285811ac47599",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            },
+            {
+              "id": "bank-account-1-en-kokoro-michael",
+              "modelId": "en-kokoro-michael",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/4777d0312ad9dd60c8a58b243666b7a467499ffd3c4436002ff50f6cd5399495?v=97954380124e7f40",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "en-four-or-ten-5",
+          "text": "Not ten, four!",
+          "translation": "Not ten, four!",
+          "notes": "Existing fleet recording. Chinese version of this same passage is available under Mandarin.",
+          "clips": [
+            {
+              "id": "four-or-ten-5-en-kokoro-heart",
+              "modelId": "en-kokoro-heart",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/30ef77f9df1b7cdfd7184ebea1a15fe00e4f728155e973c9be73a0a60c11aad3?v=38ccc87958f99910",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            },
+            {
+              "id": "four-or-ten-5-en-kokoro-michael",
+              "modelId": "en-kokoro-michael",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/924f596d21b190573086caba8b492d9fb51eefba6dbbe84c484a386e224f2a85?v=9a0d5da4077934e6",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "en-taxi-6",
+          "text": "All right, one hundred and five yuan in total",
+          "translation": "All right, one hundred and five yuan in total",
+          "notes": "Existing fleet recording. Chinese version of this same passage is available under Mandarin.",
+          "clips": [
+            {
+              "id": "taxi-6-en-kokoro-heart",
+              "modelId": "en-kokoro-heart",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/1f5647b9dc5194972760d49b3f309becf301161c669c2b5a4f38ffe5968225ef?v=ea1ecb0658fc0724",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            },
+            {
+              "id": "taxi-6-en-kokoro-michael",
+              "modelId": "en-kokoro-michael",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/65396783267dcadd183c2edb66da5e61500f71965d3dc9458656c6f64219aded?v=5314aef399175ecc",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "en-mountain-rubbish-6",
+          "text": "True, but bins attract animals. The best way is to carry it down yourself",
+          "translation": "True, but bins attract animals. The best way is to carry it down yourself",
+          "notes": "Existing fleet recording. Chinese version of this same passage is available under Mandarin.",
+          "clips": [
+            {
+              "id": "mountain-rubbish-6-en-kokoro-heart",
+              "modelId": "en-kokoro-heart",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/d709281ecacbf55d6a73d2012b2b421746c9f2419a9bc8b7d35f1f2f77cd80b0?v=ebaccb177d680b34",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            },
+            {
+              "id": "mountain-rubbish-6-en-kokoro-michael",
+              "modelId": "en-kokoro-michael",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/8798fe587eb12132d4d652201bbc4fae814d0540819738339c98006aab9bec6c?v=dfe0c2c24b0d5266",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "en-reunion-12",
+          "text": "Yes, time waits for no one. But old friends are always old friends",
+          "translation": "Yes, time waits for no one. But old friends are always old friends",
+          "notes": "Existing fleet recording. Chinese version of this same passage is available under Mandarin.",
+          "clips": [
+            {
+              "id": "reunion-12-en-kokoro-heart",
+              "modelId": "en-kokoro-heart",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/d96207ad51ec494f54aa9f937b994eab13e27b4ff870513dd0bd1342d95a7448?v=a75b503bdf81409d",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            },
+            {
+              "id": "reunion-12-en-kokoro-michael",
+              "modelId": "en-kokoro-michael",
+              "url": "https://api.freeappstore.online/v1/apps/sayback/generation/artifacts/9c0e4abf8fa7d5096c41fd78ecc0da7280b2eb3c223c07ee35abdc991fe90a43?v=04467fdf514a96f1",
+              "sourceLabel": "Sayback production",
+              "sourceUrl": "https://sayback.freeappstore.online",
+              "kind": "production"
+            }
+          ]
+        },
+        {
+          "id": "en-friends-official",
+          "text": "Friends fell out often because life was changing so fast. The easiest thing in the world was to lose touch with someone.",
+          "translation": "Friends fell out often because life was changing so fast. The easiest thing in the world was to lose touch with someone.",
+          "notes": "Same published text across Kokoro and Matcha. Voices and model training differ; this is a listening comparison, not a benchmark.",
+          "clips": [
+            {
+              "id": "friends-kokoro",
+              "modelId": "official-kokoro-v1-heart",
+              "url": "https://k2-fsa.github.io/sherpa/_static/kokoro-multi-lang-v1_0/kokoro-1.0-sid-3-en-us.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/kokoro.html",
+              "kind": "official"
+            },
+            {
+              "id": "friends-matcha",
+              "modelId": "official-matcha-ljs",
+              "url": "https://k2-fsa.github.io/sherpa/_static/matcha-icefall-en_US-ljspeech/matcha-ljspeech-1.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html",
+              "kind": "official"
+            }
+          ]
+        },
+        {
+          "id": "en-free-time-official",
+          "text": "Today as always, men fall into two groups: slaves and free men. Whoever does not have two-thirds of his day for himself, is a slave, whatever he may be: a statesman, a businessman, an official, or a scholar.",
+          "translation": "Today as always, men fall into two groups: slaves and free men. Whoever does not have two-thirds of his day for himself, is a slave, whatever he may be: a statesman, a businessman, an official, or a scholar.",
+          "notes": "Same published text across Matcha and Piper. This quotation is used by the official demo.",
+          "clips": [
+            {
+              "id": "men-matcha",
+              "modelId": "official-matcha-ljs",
+              "url": "https://k2-fsa.github.io/sherpa/_static/matcha-icefall-en_US-ljspeech/matcha-ljspeech-0.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html",
+              "kind": "official"
+            },
+            {
+              "id": "men-piper",
+              "modelId": "official-piper-glados",
+              "url": "https://k2-fsa.github.io/sherpa/_static/vits-piper-glados/glados-men.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html",
+              "kind": "official"
+            }
+          ]
+        },
+        {
+          "id": "en-team-official",
+          "text": "liliana, the most beautiful and lovely assistant of our team!",
+          "translation": "liliana, the most beautiful and lovely assistant of our team!",
+          "notes": "Same short text across LJSpeech VITS and Piper Lessac. Different speaker identity affects sound.",
+          "clips": [
+            {
+              "id": "team-vits",
+              "modelId": "official-vits-ljs",
+              "url": "https://k2-fsa.github.io/sherpa/_static/vits-ljs/liliana.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html",
+              "kind": "official"
+            },
+            {
+              "id": "team-piper",
+              "modelId": "official-piper-lessac",
+              "url": "https://k2-fsa.github.io/sherpa/_static/vits-piper/liliana-piper-en_US-lessac-medium.wav",
+              "sourceLabel": "Official sherpa-onnx demo",
+              "sourceUrl": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html",
+              "kind": "official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "locale": "es-ES",
+      "samples": [
+        {
+          "id": "es-rainbow",
+          "text": "Un arcoíris​ o arco iris es un fenómeno óptico y meteorológico que consiste en la aparición en el cielo de un arco de luz multicolor, originado por la descomposición de la luz solar en el espectro visible, la cual se produce por refracción, cuando los rayos del sol atraviesan pequeñas gotas de agua contenidas en la atmósfera terrestre.",
+          "translation": "A rainbow is an optical and meteorological phenomenon consisting of a multicoloured arc of light in the sky. It arises when sunlight is separated into the visible spectrum through refraction as the rays pass through tiny water droplets in the Earth’s atmosphere.",
+          "notes": "Same source paragraph across these voices. Source: local-language Wikipedia article about rainbows, as published in the Piper demo. English translation prepared for this comparison. Wikipedia text is CC BY-SA; see source article and model cards.",
+          "sourceUrl": "https://es.wikipedia.org/wiki/Arco%C3%ADris",
+          "clips": [
+            {
+              "id": "es-es_ES-davefx-medium",
+              "modelId": "official-piper-es-es-davefx-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/es/es_ES/davefx/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#es_ES-davefx-medium",
+              "kind": "official"
+            },
+            {
+              "id": "es-es_ES-sharvard-medium",
+              "modelId": "official-piper-es-es-sharvard-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/es/es_ES/sharvard/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#es_ES-sharvard-medium",
+              "kind": "official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "locale": "fr-FR",
+      "samples": [
+        {
+          "id": "fr-rainbow",
+          "text": "Un arc-en-ciel est un photométéore, un phénomène optique se produisant dans le ciel, visible dans la direction opposée au Soleil quand il brille pendant la pluie.",
+          "translation": "A rainbow is a photometeor: an optical phenomenon in the sky, visible opposite the Sun when it shines during rain.",
+          "notes": "Same source paragraph across these voices. Source: local-language Wikipedia article about rainbows, as published in the Piper demo. English translation prepared for this comparison. Wikipedia text is CC BY-SA; see source article and model cards.",
+          "sourceUrl": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+          "clips": [
+            {
+              "id": "fr-fr_FR-siwis-medium",
+              "modelId": "official-piper-fr-fr-siwis-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/fr/fr_FR/siwis/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#fr_FR-siwis-medium",
+              "kind": "official"
+            },
+            {
+              "id": "fr-fr_FR-mls-medium",
+              "modelId": "official-piper-fr-fr-mls-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/fr/fr_FR/mls/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#fr_FR-mls-medium",
+              "kind": "official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt",
+      "name": "Portuguese",
+      "locale": "pt-BR",
+      "samples": [
+        {
+          "id": "pt-rainbow",
+          "text": "Um arco-íris, também popularmente denominado arco-da-velha, é um fenômeno óptico e meteorológico que separa a luz do sol em seu espectro contínuo quando o sol brilha sobre gotículas de água suspensas no ar.",
+          "translation": "A rainbow, also popularly called arco-da-velha, is an optical and meteorological phenomenon that separates sunlight into its continuous spectrum when the Sun shines on water droplets suspended in the air.",
+          "notes": "Same source paragraph across these voices. Source: local-language Wikipedia article about rainbows, as published in the Piper demo. English translation prepared for this comparison. Wikipedia text is CC BY-SA; see source article and model cards.",
+          "sourceUrl": "https://pt.wikipedia.org/wiki/Arco-%C3%ADris",
+          "clips": [
+            {
+              "id": "pt-pt_BR-faber-medium",
+              "modelId": "official-piper-pt-br-faber-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/pt/pt_BR/faber/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#pt_BR-faber-medium",
+              "kind": "official"
+            },
+            {
+              "id": "pt-pt_BR-cadu-medium",
+              "modelId": "official-piper-pt-br-cadu-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/pt/pt_BR/cadu/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#pt_BR-cadu-medium",
+              "kind": "official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru",
+      "name": "Russian",
+      "locale": "ru-RU",
+      "samples": [
+        {
+          "id": "ru-rainbow",
+          "text": "Радуга, атмосферное, оптическое и метеорологическое явление, наблюдаемое при освещении ярким источником света множества водяных капель.",
+          "translation": "A rainbow is an atmospheric, optical and meteorological phenomenon observed when a bright light source illuminates many water droplets.",
+          "notes": "Same source paragraph across these voices. Source: local-language Wikipedia article about rainbows, as published in the Piper demo. English translation prepared for this comparison. Wikipedia text is CC BY-SA; see source article and model cards.",
+          "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0",
+          "clips": [
+            {
+              "id": "ru-ru_RU-denis-medium",
+              "modelId": "official-piper-ru-ru-denis-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/ru/ru_RU/denis/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#ru_RU-denis-medium",
+              "kind": "official"
+            },
+            {
+              "id": "ru-ru_RU-dmitri-medium",
+              "modelId": "official-piper-ru-ru-dmitri-medium",
+              "url": "https://rhasspy.github.io/piper-samples/samples/ru/ru_RU/dmitri/medium/speaker_0.mp3",
+              "sourceLabel": "Official Piper sample",
+              "sourceUrl": "https://rhasspy.github.io/piper-samples/#ru_RU-dmitri-medium",
+              "kind": "official"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
