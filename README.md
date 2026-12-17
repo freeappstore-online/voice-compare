@@ -23,6 +23,10 @@ fas check
 
 Push `main` to deploy through the standard FAS GitHub Actions workflow. No server or API key is required for listening. External official demos require internet. Device voice availability depends on the OS/browser; a device voice is never labelled as a known underlying model.
 
+The UI lives in separate Compare, Models and Research components, with shared controls and voice cards. `playback.ts` and `deviceSpeech.ts` own media events, cancellation and timeouts; leaving Compare stops playback. Language, passage, speed, recording filter and device voice stay in app state across navigation, including Settings, without automatically restarting audio. These selections reset on a full reload.
+
+`platformData.ts` validates public responses and caches manifests for 30 seconds. Refresh invalidates the requested sets; obsolete requests cannot update the current passage. Tests cover media event races, speech watchdogs, response validation, cache refresh and passage changes during loading. Active playback also guards PWA updates.
+
 ## Sample provenance
 
 `web/src/data/catalog.json` is the curated catalogue. Each clip has its original source link and a category: production, official upstream demo, or locally reproduced app worker. Same passage comparisons preserve the original speed and loudness; the common playback-speed control is for listening only. Translation describes the intended source text, not an independently verified audio transcript. Different texts appear as separate passages rather than being presented as a controlled comparison.
