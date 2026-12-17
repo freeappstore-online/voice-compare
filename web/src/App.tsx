@@ -83,6 +83,8 @@ function Compare({languageId,sampleId,setLanguageId,setSampleId}: {languageId:st
       <p lang={language.locale} dir="auto" className="my-4 text-2xl font-semibold leading-relaxed text-ink sm:text-3xl">{sample.text}</p>
       {sample.pinyin&&<p className="mb-3 text-sm leading-relaxed text-muted">{sample.pinyin}</p>}
       {sample.translation!==sample.text&&<p className="text-base leading-relaxed text-ink">{sample.translation}</p>}
+      {sample.difficulty==='challenging'&&<p className="mt-3 text-sm font-semibold text-ink">Raw input is intentional. Text and translations show the intended wording, not a verified transcript. Current FAS native frontends may omit words or numbers; compare missing content too.</p>}
+      {sample.difficulty==='challenging'&&language.id==='es'&&!!sample.requests?.length&&<p className="mt-2 text-sm text-muted">Spanish requests are accepted, but current native pronunciation coverage is incomplete.</p>}
       {sample.listenFor&&sample.listenFor.length>0&&<div className="mt-4 text-sm"><p className="font-bold text-ink">Listen for</p><ul className="mt-2 list-inside list-disc space-y-1 text-muted">{sample.listenFor.map(cue=><li key={cue}>{cue}</li>)}</ul></div>}
       {sample.notes&&<p className="mt-3 text-sm text-muted">{sample.notes}</p>}{sample.sourceUrl&&<a href={sample.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline">Original text & attribution ↗</a>}
     </Card>
