@@ -4,6 +4,8 @@ import { Badge, Card, PageHeader, Shell, useOnline, type NavItem } from '@freeap
 import rawCatalog from './data/catalog.json';
 import { matchingVoices, type Catalog, type Clip, type Model } from './catalog';
 import { Player, type Playback } from './playback';
+import { usePlatformGeneration } from './usePlatformGeneration';
+import { PlatformCoverage } from './PlatformCoverage';
 
 const catalog = rawCatalog as Catalog;
 export const fas = initApp({ appId: 'voice-compare' });
@@ -28,7 +30,10 @@ export default function App() {
 }
 function Compare({languageId,sampleId,setLanguageId,setSampleId}: {languageId:string;sampleId:string;setLanguageId:(id:string)=>void;setSampleId:(id:string)=>void}) {
   const language=catalog.languages.find(l=>l.id===languageId)??catalog.languages[0];
-  const sample=language?.samples.find(s=>s.id===sampleId)??language?.samples[0];
+  const sample=language?.samples.find(s=>s.id===sampleId)??language?.samples.find(s=>s.difficulty==='challenging')??language?.samples[0];
+  const generated=usePlatformGeneration(sample?.requests);
+  const availableClips=[...(sample?.clips??[]),...generated.results.flatMap(r=>r.clip?[r.clip]:[])];
+  const waiting=generated.results.filter(r=>r.status!=='ready');
   const [rate,setRate]=useState(1),[filter,setFilter]=useState('all');
   const [playback,setPlayback]=useState<Playback>({id:null,phase:'idle'});
   const [speech,setSpeech]=useState<'idle'|'playing'|'paused'>('idle');
@@ -63,26 +68,31 @@ function Compare({languageId,sampleId,setLanguageId,setSampleId}: {languageId:st
     speechTimer.current=setTimeout(fail,7000);setSpeech('playing');speechSynthesis.speak(utterance);
   }
   if(!language||!sample)return <PageHeader title="No samples available" description="The sample catalog is empty. Please try again later."/>;
-  const models=catalog.models.filter(m=>sample.clips.some(c=>c.modelId===m.id));
-  const clips=sample.clips.filter(c=>filter==='all'||c.modelId===filter);
+  const models=catalog.models.filter(m=>availableClips.some(c=>c.modelId===m.id)||sample.requests?.some(r=>r.modelId===m.id));
+  const clips=availableClips.filter(c=>filter==='all'||c.modelId===filter);
   return <div className="grid gap-5">
     <div className="sr-only"><PageHeader title="Compare voices"/></div>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_2fr_1fr]">
       <Field label="Language"><select className={fieldClass} value={language.id} onChange={e=>{setLanguageId(e.target.value);setSampleId('');setFilter('all');}}>{catalog.languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></Field>
-      <Field label="Passage"><select className={fieldClass} value={sample.id} onChange={e=>{setSampleId(e.target.value);setFilter('all');}}>{language.samples.map((s,i)=><option key={s.id} value={s.id}>{i+1}. {s.translation||s.text}</option>)}</select></Field>
+      <Field label="Passage"><select className={fieldClass} value={sample.id} onChange={e=>{setSampleId(e.target.value);setFilter('all');}}>{language.samples.map((s,i)=><option key={s.id} value={s.id}>{s.difficulty==='challenging'?'Challenging · ':''}{s.title||`${i+1}. ${s.translation||s.text}`}</option>)}</select></Field>
       <Field label="Playback speed"><select className={fieldClass} value={rate} onChange={e=>{stopSpeech();setRate(Number(e.target.value));}}>{[.75,.9,1,1.1,1.25].map(r=><option key={r} value={r}>{r===1?'Original speed':`${r}×`}</option>)}</select></Field>
     </div>
     <Card className="bg-accent-soft">
-      <div className="flex flex-wrap items-center justify-between gap-3"><span className="text-xs font-bold uppercase tracking-widest text-accent-deep">Listen to the same passage</span><Badge>{sample.clips.length} recordings</Badge></div>
+      <div className="flex flex-wrap items-center justify-between gap-3"><span className="text-xs font-bold uppercase tracking-widest text-accent-deep">Listen to the same passage</span><div className="flex flex-wrap gap-2">{sample.difficulty==='challenging'&&<Badge variant="warning">Challenging</Badge>}<Badge>{availableClips.length} recordings ready</Badge></div></div>
+      {sample.title&&<h2 className="mt-4 text-lg font-bold text-ink">{sample.title}</h2>}
       <p lang={language.locale} dir="auto" className="my-4 text-2xl font-semibold leading-relaxed text-ink sm:text-3xl">{sample.text}</p>
       {sample.pinyin&&<p className="mb-3 text-sm leading-relaxed text-muted">{sample.pinyin}</p>}
       {sample.translation!==sample.text&&<p className="text-base leading-relaxed text-ink">{sample.translation}</p>}
+      {sample.listenFor&&sample.listenFor.length>0&&<div className="mt-4 text-sm"><p className="font-bold text-ink">Listen for</p><ul className="mt-2 list-inside list-disc space-y-1 text-muted">{sample.listenFor.map(cue=><li key={cue}>{cue}</li>)}</ul></div>}
       {sample.notes&&<p className="mt-3 text-sm text-muted">{sample.notes}</p>}{sample.sourceUrl&&<a href={sample.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline">Original text & attribution ↗</a>}
     </Card>
+    {!!sample.requests?.length&&<div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-panel p-3"><p role="status" className="text-sm text-muted">{generated.loading?'Checking FAS recordings…':`${generated.results.filter(r=>r.status==='ready').length} of ${sample.requests.length} FAS recordings published. Requests wait for a contributing device; publication does not imply listener review.`}</p><Button onClick={generated.refresh} disabled={generated.loading}>Refresh recordings</Button></div>}
+    {sample.difficulty==='challenging'&&!sample.requests?.length&&<p className="rounded-xl border border-line bg-panel p-3 text-sm text-muted">FAS generation is not currently supported for this language. Try the passage with an installed device voice. Existing public demos remain available in the Passage list.</p>}
     {!online&&<p role="status" className="rounded-xl border border-line bg-panel p-3 text-sm text-muted">You’re offline. Downloaded samples may play; remote recordings need a connection. Installed device voices may still work.</p>}
     <div className="flex flex-wrap items-end justify-between gap-3"><p className="text-sm text-muted">Play a voice, then another to compare. Starting one stops the other.</p><div className="w-full sm:w-64"><Field label="Show recordings"><select className={fieldClass} value={filter} onChange={e=>{stop();setFilter(e.target.value);}}><option value="all">All voices</option>{models.map(m=><option key={m.id} value={m.id}>{m.name} {m.voice??''}</option>)}</select></Field></div></div>
     <div className="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3">
       {clips.map((clip,index)=>{const model=catalog.models.find(m=>m.id===clip.modelId);return <VoiceCard key={clip.id} clip={clip} model={model} index={index} playback={playback} play={()=>{stopSpeech();setSpeechError('');void player.current?.toggle(clip.id,clip.url,rate);}}/>;})}
+      {waiting.filter(r=>filter==='all'||r.request.modelId===filter).map(r=>{const model=catalog.models.find(m=>m.id===r.request.modelId);return <Card key={r.request.modelId} className="flex flex-col gap-3"><Badge variant="warning">{generated.loading?'Checking recording':r.status==='error'?'Status unavailable':r.status==='unrequested'?'Not requested yet':'Waiting for recording'}</Badge><h2 className="text-xl font-bold">{model?.name??r.request.modelId}</h2><p className="text-sm text-muted">{[model?.version,model?.voice].filter(Boolean).join(' · ')}</p><p className="text-sm text-muted">{r.status==='error'?'The public manifest could not be checked. Refresh to try again.':r.status==='unrequested'?'This passage has not been submitted to FAS yet.':'No published audio is available for this voice and passage yet. A request is not a recording.'}</p><Button disabled onClick={()=>{}}>Recording unavailable</Button></Card>;})}
       <Card className="flex flex-col gap-4 border-dashed">
         <div><p className="text-xs font-bold uppercase tracking-wider text-muted">On your device</p><h2 className="mt-2 text-lg font-bold">Browser voice</h2><p className="mt-2 text-sm leading-relaxed text-muted">Compare your installed voice with the recordings.</p></div>
         {voices.length>0?<Field label="Installed voice"><select className={fieldClass} value={voice?.voiceURI??''} onChange={e=>{stopSpeech();setVoiceId(e.target.value);setSpeechError('');}}>{voices.map(v=><option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}{v.localService?' · local':' · online'}</option>)}</select></Field>:<p className="text-sm text-muted">{speechSupported?'No matching voice is currently available. Install a voice for this language in your device’s speech settings.':'This browser does not support device speech.'}</p>}
@@ -98,7 +108,7 @@ function VoiceCard({clip,model,index,playback,play}: {clip:Clip;model?:Model;ind
   const current=playback.id===clip.id,playing=current&&playback.phase==='playing',loading=current&&playback.phase==='loading',paused=current&&playback.phase==='paused';
   const label=playing?'Pause':paused?'Resume':loading?'Loading…':'Play sample';
   return <Card className={`flex min-w-0 flex-col gap-4 ${playing?'border-accent':''}`}>
-    <div className="flex flex-wrap items-center justify-between gap-2"><span className="text-xs font-bold text-muted">VOICE {String(index+1).padStart(2,'0')}</span><Badge variant={clip.kind==='reproduced'?'warning':'default'}>{clip.kind==='reproduced'?'App reproduction':clip.kind==='official'?'Public demo':'Fleet recording'}</Badge></div>
+    <div className="flex flex-wrap items-center justify-between gap-2"><span className="text-xs font-bold text-muted">VOICE {String(index+1).padStart(2,'0')}</span><Badge variant={clip.kind==='reproduced'?'warning':'default'}>{clip.kind==='reproduced'?'App reproduction':clip.kind==='official'?'Public demo':clip.kind==='platform'?'FAS generated':'Fleet recording'}</Badge></div>
     <div><h2 className="text-xl font-bold">{model?.name??clip.modelId}</h2><p className="mt-1 text-sm text-muted">{[model?.version,model?.voice].filter(Boolean).join(' · ')}</p></div>
     <div className="mt-auto flex flex-wrap items-center gap-3"><Button onClick={play} active={playing} disabled={loading} label={`${label} ${model?.name??clip.modelId} ${model?.voice??''}`}>{playing?'Ⅱ':'▶'} {label}</Button><a href={clip.url} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Audio file ↗</a></div>
     {current&&playback.phase==='error'&&<p role="alert" className="text-sm text-danger">{playback.message}</p>}
@@ -106,7 +116,7 @@ function VoiceCard({clip,model,index,playback,play}: {clip:Clip;model?:Model;ind
   </Card>;
 }
 function Models() {
-  return <div className="grid gap-5"><div className="sr-only"><PageHeader title="Models & sources"/></div><p className="text-sm text-muted">A listening library of fleet voices and public demos. Coverage varies by model and language; this is not a directory of every TTS model.</p><div className="grid gap-4 md:grid-cols-2">{catalog.models.map(m=><Card key={m.id}><h2 className="text-lg font-bold">{m.name}</h2><p className="mt-1 text-sm text-accent">{[m.version,m.voice].filter(Boolean).join(' · ')}</p><p className="mt-3 text-sm leading-relaxed text-muted">{m.description}</p>{m.fleet&&m.fleet.length>0&&<p className="mt-3 text-sm text-muted">Used in: {m.fleet.join(', ')}</p>}{m.license&&<p className="mt-3 text-xs text-muted">License: {m.license}</p>}<p className="mt-3 text-xs text-muted">Samples: {catalog.languages.filter(l=>l.samples.some(s=>s.clips.some(c=>c.modelId===m.id))).map(l=>l.name).join(', ')||'None yet'}</p>{m.sourceUrl&&<a href={m.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline">Model / implementation ↗</a>}{m.modelCardUrl&&<a href={m.modelCardUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center text-sm font-semibold text-accent underline">Model card & license ↗</a>}</Card>)}</div></div>;
+  return <div className="grid gap-5"><div className="sr-only"><PageHeader title="Models & sources"/></div><p className="text-sm text-muted">A listening library of fleet voices and public demos. Coverage varies by model and language; this is not a directory of every TTS model.</p><PlatformCoverage/><div className="grid gap-4 md:grid-cols-2">{catalog.models.map(m=><Card key={m.id}><h2 className="text-lg font-bold">{m.name}</h2><p className="mt-1 text-sm text-accent">{[m.version,m.voice].filter(Boolean).join(' · ')}</p><p className="mt-3 text-sm leading-relaxed text-muted">{m.description}</p>{m.fleet&&m.fleet.length>0&&<p className="mt-3 text-sm text-muted">Used in: {m.fleet.join(', ')}</p>}{m.license&&<p className="mt-3 text-xs text-muted">License: {m.license}</p>}<p className="mt-3 text-xs text-muted">Samples: {catalog.languages.filter(l=>l.samples.some(s=>s.clips.some(c=>c.modelId===m.id))).map(l=>l.name).join(', ')||'None yet'}</p>{catalog.languages.some(l=>l.samples.some(s=>s.requests?.some(r=>r.modelId===m.id)))&&<p className="mt-2 text-xs text-muted">FAS challenge requests: {catalog.languages.filter(l=>l.samples.some(s=>s.requests?.some(r=>r.modelId===m.id))).map(l=>l.name).join(', ')}. Check Compare for published recordings.</p>}{m.sourceUrl&&<a href={m.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline">Model / implementation ↗</a>}{m.modelCardUrl&&<a href={m.modelCardUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center text-sm font-semibold text-accent underline">Model card & license ↗</a>}</Card>)}</div></div>;
 }
 const research=[
   {name:'Open TTS Leaderboard',description:'Compare published speech accuracy and inference measurements across languages. Select the language you need. Accuracy scores do not measure every aspect of naturalness.',url:'https://huggingface.co/spaces/hf-audio/open_tts_leaderboard'},

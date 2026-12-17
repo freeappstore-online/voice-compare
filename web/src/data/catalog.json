@@ -278,6 +278,78 @@
       "sourceUrl": "https://rhasspy.github.io/piper-samples/#ru_RU-dmitri-medium",
       "license": "CC0",
       "modelCardUrl": "https://rhasspy.github.io/piper-samples/samples/ru/ru_RU/dmitri/medium/MODEL_CARD"
+    },
+    {
+      "id": "fas-kokoro-v11-maple",
+      "name": "Kokoro · Maple",
+      "version": "v1.1-zh",
+      "voice": "af_maple",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0",
+      "fleet": [
+        "Voice Compare"
+      ]
+    },
+    {
+      "id": "fas-kokoro-v11-vale",
+      "name": "Kokoro · Vale",
+      "version": "v1.1-zh",
+      "voice": "bf_vale",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0",
+      "fleet": [
+        "Voice Compare"
+      ]
+    },
+    {
+      "id": "fas-melotts-en",
+      "name": "MeloTTS",
+      "version": "zh_en",
+      "voice": "melo",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/myshell-ai/MeloTTS-Chinese",
+      "license": "MIT",
+      "fleet": [
+        "Voice Compare"
+      ]
+    },
+    {
+      "id": "fas-kokoro-v11-041",
+      "name": "Kokoro · Mandarin 041",
+      "version": "v1.1-zh",
+      "voice": "zm_041",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0",
+      "fleet": [
+        "Voice Compare"
+      ]
+    },
+    {
+      "id": "fas-kokoro-es-dora",
+      "name": "Kokoro · Dora",
+      "version": "v1.0",
+      "voice": "ef_dora",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "license": "Apache-2.0",
+      "fleet": [
+        "Voice Compare"
+      ]
+    },
+    {
+      "id": "fas-kokoro-es-alex",
+      "name": "Kokoro · Alex",
+      "version": "v1.0",
+      "voice": "em_alex",
+      "description": "FAS platform community generation, original speed. Generated recordings are structurally checked by FAS and remain unreviewed until a person reviews them.",
+      "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "license": "Apache-2.0",
+      "fleet": [
+        "Voice Compare"
+      ]
     }
   ],
   "languages": [
@@ -286,6 +358,171 @@
       "name": "Chinese · Mandarin",
       "locale": "zh-CN",
       "samples": [
+        {
+          "id": "challenge-zh-numbers",
+          "title": "Dates, money and identifiers",
+          "text": "请在2027年3月14日08:05之前确认订单A-2048。原价是1,280.50元，先打八五折，再加6%的服务费。版本从2.9升级到3.10；客服电话是400-800-1234，验证码是0907。",
+          "translation": "Please confirm order A-2048 before 08:05 on March 14, 2027. The original price is 1,280.50 yuan; first apply a 15% discount, then add a 6% service charge. The version changes from 2.9 to 3.10; the customer-service number is 400-800-1234, and the verification code is 0907.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Separate date, clock time, decimal amount and percentage.",
+            "Keep the zero in code 0907 and distinguish version 3.10 from 3.1.",
+            "Read the order ID and telephone number intelligibly."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. 八五折 means pay 85% of the original price, equivalent to a 15% discount. Several conventional identifier readings are acceptable; compare consistency rather than one prescribed pronunciation. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "zh-kokoro-yunxi",
+              "setId": "8f9c025b-3235-4f0f-8c20-fdaf785d210c",
+              "key": "challenge-zh-numbers-v1"
+            },
+            {
+              "modelId": "zh-kokoro-xiaoyi",
+              "setId": "8b643f7f-6394-4924-b1c1-5b59d0ce1a29",
+              "key": "challenge-zh-numbers-v1"
+            },
+            {
+              "modelId": "zh-kokoro-v11-001",
+              "setId": "c233d0a9-a081-4000-ade9-033efa89b47d",
+              "key": "challenge-zh-numbers-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-041",
+              "setId": "ee15cd8f-5467-4788-9db2-408ecb89c765",
+              "key": "challenge-zh-numbers-v1"
+            },
+            {
+              "modelId": "zh-melotts",
+              "setId": "24f19fc4-d975-4871-b8f0-d4ca55b896e8",
+              "key": "challenge-zh-numbers-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-zh-context",
+          "title": "Polyphones and a change of mind",
+          "text": "银行的行长说：“这件事很重要，得重新检查。”长大的小林还没还钱，急得说不出话。妈妈问：“你了解了吗？”他回答：“了解了，不过今天不去。明天我一定去，一起把事情办好。”",
+          "translation": "The bank manager said, “This is important; it has to be checked again.” Xiaolin, now grown up, had not yet repaid the money and was so anxious that he could not speak. His mother asked, “Do you understand now?” He replied, “I understand, but I’m not going today. I’ll definitely go tomorrow, and we’ll get it sorted out together.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "银行/行长: háng, but 重新: chóng and 重要: zhòng.",
+            "长大: zhǎng; 还没: hái versus 还钱: huán.",
+            "得 in 得重新 is děi, while 急得 is a structural particle; 了解 starts liǎo.",
+            "Check 不去 and 一定/一起 tone changes, dialogue turns and natural pauses."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "zh-kokoro-yunxi",
+              "setId": "8f9c025b-3235-4f0f-8c20-fdaf785d210c",
+              "key": "challenge-zh-context-v1"
+            },
+            {
+              "modelId": "zh-kokoro-xiaoyi",
+              "setId": "8b643f7f-6394-4924-b1c1-5b59d0ce1a29",
+              "key": "challenge-zh-context-v1"
+            },
+            {
+              "modelId": "zh-kokoro-v11-001",
+              "setId": "c233d0a9-a081-4000-ade9-033efa89b47d",
+              "key": "challenge-zh-context-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-041",
+              "setId": "ee15cd8f-5467-4788-9db2-408ecb89c765",
+              "key": "challenge-zh-context-v1"
+            },
+            {
+              "modelId": "zh-melotts",
+              "setId": "24f19fc4-d975-4871-b8f0-d4ca55b896e8",
+              "key": "challenge-zh-context-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-zh-narration",
+          "title": "A delayed train and an unexpected welcome",
+          "text": "雨停时，最后一班列车刚好进站。林安抱着修好的小提琴，沿着湿漉漉的月台慢慢走。他本想给父亲一个惊喜，却发现父亲早已站在出口，手里还拿着两杯热茶。\n\n“你怎么知道我今天回来？”他问。父亲笑了：“我不知道。所以这个星期，我每天都来。”远处的广播又响起来，两个人却谁也没有急着离开。",
+          "translation": "When the rain stopped, the last train was just pulling into the station. Holding his repaired violin, Lin An walked slowly along the wet platform. He had hoped to surprise his father, but found him already waiting at the exit with two cups of hot tea.\n\n“How did you know I was coming back today?” he asked. His father smiled. “I didn’t. So I’ve come every day this week.” The distant announcement sounded again, but neither of them was in a hurry to leave.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Maintain pacing through a longer passage without dropping the final sentence.",
+            "Make the father’s reply warm and understated, with a clear paragraph break.",
+            "Keep 林安 as the name Lín Ān, and distinguish the two speakers."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "zh-kokoro-yunxi",
+              "setId": "8f9c025b-3235-4f0f-8c20-fdaf785d210c",
+              "key": "challenge-zh-narration-v1"
+            },
+            {
+              "modelId": "zh-kokoro-xiaoyi",
+              "setId": "8b643f7f-6394-4924-b1c1-5b59d0ce1a29",
+              "key": "challenge-zh-narration-v1"
+            },
+            {
+              "modelId": "zh-kokoro-v11-001",
+              "setId": "c233d0a9-a081-4000-ade9-033efa89b47d",
+              "key": "challenge-zh-narration-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-041",
+              "setId": "ee15cd8f-5467-4788-9db2-408ecb89c765",
+              "key": "challenge-zh-narration-v1"
+            },
+            {
+              "modelId": "zh-melotts",
+              "setId": "24f19fc4-d975-4871-b8f0-d4ca55b896e8",
+              "key": "challenge-zh-narration-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-zh-mixed",
+          "title": "Names, abbreviations and mixed English",
+          "text": "苏珊把README发给欧阳老师：“API v2已经上线，URL里别加空格。请把Wi-Fi名称设成River-7，再用USB-C连接。”老师问：“是字母O，还是数字0？”她说：“O；后面才是零。”",
+          "translation": "Susan sent the README to Teacher Ouyang: “API v2 is live. Don’t add spaces to the URL. Set the Wi-Fi name to River-7, then connect using USB-C.” The teacher asked, “Is that the letter O or the digit 0?” She replied, “O; the zero comes later.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Keep 欧阳 as the surname Ōuyáng and 苏珊 as Sūshān.",
+            "Switch cleanly between Mandarin and README, API, URL, Wi-Fi and USB-C.",
+            "Clearly distinguish letter O from digit zero."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Mixed-script handling is deliberately tested; an engine may reject this passage or fall back to a device voice. Record that outcome explicitly rather than calling it the requested model. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "zh-kokoro-yunxi",
+              "setId": "8f9c025b-3235-4f0f-8c20-fdaf785d210c",
+              "key": "challenge-zh-mixed-v1"
+            },
+            {
+              "modelId": "zh-kokoro-xiaoyi",
+              "setId": "8b643f7f-6394-4924-b1c1-5b59d0ce1a29",
+              "key": "challenge-zh-mixed-v1"
+            },
+            {
+              "modelId": "zh-kokoro-v11-001",
+              "setId": "c233d0a9-a081-4000-ade9-033efa89b47d",
+              "key": "challenge-zh-mixed-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-041",
+              "setId": "ee15cd8f-5467-4788-9db2-408ecb89c765",
+              "key": "challenge-zh-mixed-v1"
+            },
+            {
+              "modelId": "zh-melotts",
+              "setId": "24f19fc4-d975-4871-b8f0-d4ca55b896e8",
+              "key": "challenge-zh-mixed-v1"
+            }
+          ]
+        },
         {
           "id": "bank-account-1",
           "text": "你好，我想开一个银行账户。",
@@ -721,6 +958,170 @@
       "locale": "en-US",
       "samples": [
         {
+          "id": "challenge-en-numbers",
+          "title": "Dates, prices and identifiers",
+          "text": "Please confirm order A-2048 by 08:05 on 14 March 2027. The price is $1,280.50 before a 15% discount and a 6% service fee. Update version 2.9 to 3.10, keep reference 0907, and call +61 3 9012 3456 if the total looks wrong.",
+          "translation": "Please confirm order A-2048 by 08:05 on 14 March 2027. The price is $1,280.50 before a 15% discount and a 6% service fee. Update version 2.9 to 3.10, keep reference 0907, and call +61 3 9012 3456 if the total looks wrong.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Distinguish money, clock time, date, percentage and version numbers.",
+            "Preserve the leading zero in reference 0907.",
+            "Read the telephone country code and grouped digits clearly."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Currency symbol is intentionally unspecified dollars; any consistent dollar reading is acceptable. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "en-kokoro-heart",
+              "setId": "03cea35c-641a-448c-abdd-00d3be5349ac",
+              "key": "challenge-en-numbers-v1"
+            },
+            {
+              "modelId": "en-kokoro-michael",
+              "setId": "5e3e7334-07aa-4e3f-bbda-4a8066edf478",
+              "key": "challenge-en-numbers-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-maple",
+              "setId": "f91a256f-bf76-4a50-b011-492f8b9b8157",
+              "key": "challenge-en-numbers-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-vale",
+              "setId": "61ef67c2-e63e-4564-b452-34fcf86c2030",
+              "key": "challenge-en-numbers-v1"
+            },
+            {
+              "modelId": "fas-melotts-en",
+              "setId": "343d2cdf-8501-468f-897a-71aea0ab2f74",
+              "key": "challenge-en-numbers-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-en-context",
+          "title": "Context, contractions and dialogue",
+          "text": "“I’ll record the meeting,” said Dr. Reed, “but the record must stay private.” Maya read his note, then asked, “Have you read this? We’re close to the river, so close the window before the wind picks up.” He sighed. “I’d rather not rush. Are you sure we can’t wait?”",
+          "translation": "“I’ll record the meeting,” said Dr. Reed, “but the record must stay private.” Maya read his note, then asked, “Have you read this? We’re close to the river, so close the window before the wind picks up.” He sighed. “I’d rather not rush. Are you sure we can’t wait?”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Verb record versus noun record; past read in both contexts.",
+            "Distinguish close to the river from close the window.",
+            "Keep contractions fluent and the final question uncertain rather than flat."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "en-kokoro-heart",
+              "setId": "03cea35c-641a-448c-abdd-00d3be5349ac",
+              "key": "challenge-en-context-v1"
+            },
+            {
+              "modelId": "en-kokoro-michael",
+              "setId": "5e3e7334-07aa-4e3f-bbda-4a8066edf478",
+              "key": "challenge-en-context-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-maple",
+              "setId": "f91a256f-bf76-4a50-b011-492f8b9b8157",
+              "key": "challenge-en-context-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-vale",
+              "setId": "61ef67c2-e63e-4564-b452-34fcf86c2030",
+              "key": "challenge-en-context-v1"
+            },
+            {
+              "modelId": "fas-melotts-en",
+              "setId": "343d2cdf-8501-468f-897a-71aea0ab2f74",
+              "key": "challenge-en-context-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-en-narration",
+          "title": "The light in the station",
+          "text": "The last train arrived after the rain had stopped. Nora stepped onto the platform carrying the violin she had finally repaired. She had planned to surprise her father, but he was already waiting by the exit with two cups of tea.\n\n“How did you know I was coming today?” she asked.\n\n“I didn’t,” he said. “I’ve come every evening this week.” Beyond the glass doors, a taxi sounded its horn. Neither of them moved.",
+          "translation": "The last train arrived after the rain had stopped. Nora stepped onto the platform carrying the violin she had finally repaired. She had planned to surprise her father, but he was already waiting by the exit with two cups of tea.\n\n“How did you know I was coming today?” she asked.\n\n“I didn’t,” he said. “I’ve come every evening this week.” Beyond the glass doors, a taxi sounded its horn. Neither of them moved.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Hold narrative rhythm through paragraphs and short quoted replies.",
+            "Make the reveal quiet and warm without exaggerating it.",
+            "Keep the final two sentences complete, with a natural ending."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "en-kokoro-heart",
+              "setId": "03cea35c-641a-448c-abdd-00d3be5349ac",
+              "key": "challenge-en-narration-v1"
+            },
+            {
+              "modelId": "en-kokoro-michael",
+              "setId": "5e3e7334-07aa-4e3f-bbda-4a8066edf478",
+              "key": "challenge-en-narration-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-maple",
+              "setId": "f91a256f-bf76-4a50-b011-492f8b9b8157",
+              "key": "challenge-en-narration-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-vale",
+              "setId": "61ef67c2-e63e-4564-b452-34fcf86c2030",
+              "key": "challenge-en-narration-v1"
+            },
+            {
+              "modelId": "fas-melotts-en",
+              "setId": "343d2cdf-8501-468f-897a-71aea0ab2f74",
+              "key": "challenge-en-narration-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-en-mixed",
+          "title": "Names, acronyms and technical speech",
+          "text": "Siobhan O’Neill sent José Álvarez the README: “The API v2 URL is in the PDF. Use USB-C, select Wi-Fi network River-7, and keep ID O-0907 unchanged.” José asked, “Is that the letter O or a zero?” “The letter first,” she replied, “then zero, nine, zero, seven.”",
+          "translation": "Siobhan O’Neill sent José Álvarez the README: “The API v2 URL is in the PDF. Use USB-C, select Wi-Fi network River-7, and keep ID O-0907 unchanged.” José asked, “Is that the letter O or a zero?” “The letter first,” she replied, “then zero, nine, zero, seven.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Handle Irish Siobhan and Spanish José Álvarez without losing the sentence.",
+            "Separate API, URL, PDF and USB-C clearly.",
+            "Keep O-0907 consistent with the spoken clarification."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Names may follow the speaker’s accent; Siobhan is conventionally pronounced roughly shi-VAWN. README may be spoken as “read me”. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "en-kokoro-heart",
+              "setId": "03cea35c-641a-448c-abdd-00d3be5349ac",
+              "key": "challenge-en-mixed-v1"
+            },
+            {
+              "modelId": "en-kokoro-michael",
+              "setId": "5e3e7334-07aa-4e3f-bbda-4a8066edf478",
+              "key": "challenge-en-mixed-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-maple",
+              "setId": "f91a256f-bf76-4a50-b011-492f8b9b8157",
+              "key": "challenge-en-mixed-v1"
+            },
+            {
+              "modelId": "fas-kokoro-v11-vale",
+              "setId": "61ef67c2-e63e-4564-b452-34fcf86c2030",
+              "key": "challenge-en-mixed-v1"
+            },
+            {
+              "modelId": "fas-melotts-en",
+              "setId": "343d2cdf-8501-468f-897a-71aea0ab2f74",
+              "key": "challenge-en-mixed-v1"
+            }
+          ]
+        },
+        {
           "id": "en-bank-account-1",
           "text": "Hello, I would like to open a bank account",
           "translation": "Hello, I would like to open a bank account",
@@ -920,6 +1321,84 @@
       "locale": "es-ES",
       "samples": [
         {
+          "id": "challenge-es-numbers",
+          "title": "Fechas, precios e identificadores",
+          "text": "Confirme el pedido A-2048 antes de las 08:05 del 14 de marzo de 2027. El precio es de 1.280,50 €, con un descuento del 15 % y un recargo del 6 %. Actualice la versión 2.9 a la 3.10 y conserve el código 0907.",
+          "translation": "Confirm order A-2048 before 08:05 on March 14, 2027. The price is €1,280.50, with a 15% discount and a 6% surcharge. Update version 2.9 to 3.10 and keep code 0907.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Read Spanish decimal comma and thousands separator as a price.",
+            "Keep software version dots separate from decimal money.",
+            "Preserve the zero in code 0907 and distinguish time from date."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "fas-kokoro-es-dora",
+              "setId": "25b3471a-a7a0-4ea0-aec9-90b780f5df9c",
+              "key": "challenge-es-numbers-v1"
+            },
+            {
+              "modelId": "fas-kokoro-es-alex",
+              "setId": "988e3d20-24fa-4efa-b130-e71c58edad68",
+              "key": "challenge-es-numbers-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-es-context",
+          "title": "Acentos, contexto y diálogo",
+          "text": "«Si él viene, dile que sí», dijo Lucía. «Aún no sé si llegó el médico; el secretario me pidió que le dé una respuesta». Andrés dejó la taza y preguntó: «¿Te refieres al doctor León o a la doctora Ríos?». Ella sonrió: «A la doctora. Y no me hables tan rápido».",
+          "translation": "“If he comes, tell him yes,” Lucía said. “I still don’t know whether the doctor arrived; the secretary asked me to give him an answer.” Andrés put down his cup and asked, “Do you mean Dr. León or Dr. Ríos?” She smiled. “The female doctor. And don’t speak to me so quickly.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Respect accents in él, sí, aún, sé and dé.",
+            "Keep Lucía, Andrés, León and Ríos distinct and intelligible.",
+            "Use Spanish question melody and a gentle, slightly amused final request."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. English “Dr.” does not express grammatical gender; “male doctor León” and “female doctor Ríos” are the contrast in the Spanish dialogue. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "fas-kokoro-es-dora",
+              "setId": "25b3471a-a7a0-4ea0-aec9-90b780f5df9c",
+              "key": "challenge-es-context-v1"
+            },
+            {
+              "modelId": "fas-kokoro-es-alex",
+              "setId": "988e3d20-24fa-4efa-b130-e71c58edad68",
+              "key": "challenge-es-context-v1"
+            }
+          ]
+        },
+        {
+          "id": "challenge-es-narration",
+          "title": "Dos tazas de té",
+          "text": "Cuando terminó de llover, el último tren entró en la estación. Elena bajó con el violín que por fin había conseguido reparar. Quería sorprender a su padre, pero él ya la esperaba junto a la salida con dos tazas de té.\n\n«¿Cómo sabías que venía hoy?», preguntó.\n\n«No lo sabía», respondió él. «Por eso he venido todas las tardes de esta semana». Al otro lado de la puerta, un taxi tocó el claxon. Ninguno de los dos se movió.",
+          "translation": "When the rain stopped, the last train entered the station. Elena got off carrying the violin she had finally managed to repair. She wanted to surprise her father, but he was already waiting by the exit with two cups of tea.\n\n“How did you know I was coming today?” she asked.\n\n“I didn’t know,” he replied. “That’s why I’ve come every afternoon this week.” Beyond the door, a taxi sounded its horn. Neither of them moved.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Keep long clauses connected without flattening the dialogue.",
+            "Pause at paragraph changes and make the father’s reply understated.",
+            "Preserve the contrast between quería and esperaba; do not omit the final line."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score.",
+          "clips": [],
+          "requests": [
+            {
+              "modelId": "fas-kokoro-es-dora",
+              "setId": "25b3471a-a7a0-4ea0-aec9-90b780f5df9c",
+              "key": "challenge-es-narration-v1"
+            },
+            {
+              "modelId": "fas-kokoro-es-alex",
+              "setId": "988e3d20-24fa-4efa-b130-e71c58edad68",
+              "key": "challenge-es-narration-v1"
+            }
+          ]
+        },
+        {
           "id": "es-rainbow",
           "text": "Un arcoíris​ o arco iris es un fenómeno óptico y meteorológico que consiste en la aparición en el cielo de un arco de luz multicolor, originado por la descomposición de la luz solar en el espectro visible, la cual se produce por refracción, cuando los rayos del sol atraviesan pequeñas gotas de agua contenidas en la atmósfera terrestre.",
           "translation": "A rainbow is an optical and meteorological phenomenon consisting of a multicoloured arc of light in the sky. It arises when sunlight is separated into the visible spectrum through refraction as the rays pass through tiny water droplets in the Earth’s atmosphere.",
@@ -951,6 +1430,51 @@
       "name": "French",
       "locale": "fr-FR",
       "samples": [
+        {
+          "id": "challenge-fr-numbers",
+          "title": "Dates, prix et références",
+          "text": "Confirmez la commande A-2048 avant 08 h 05, le 14 mars 2027. Le prix est de 1 280,50 €, avec une réduction de 15 % puis des frais de 6 %. Passez de la version 2.9 à la version 3.10 et gardez le code 0907.",
+          "translation": "Confirm order A-2048 before 08:05 on March 14, 2027. The price is €1,280.50, with a 15% reduction followed by a 6% fee. Move from version 2.9 to version 3.10 and keep code 0907.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Read the French price, percentage and written clock time naturally.",
+            "Distinguish software version separators from money’s decimal comma.",
+            "Keep the leading zero in code 0907."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-fr-context",
+          "title": "Liaisons et intentions",
+          "text": "«Les poules du couvent couvent encore», lut Léa. Puis elle leva les yeux : «Nous portions ces cartons quand vous nous apportiez des portions de gâteau. Vous vous souvenez ?» Benoît répondit : «Bien sûr. Mais les fils de mon frère ont coupé les fils du téléphone. Comment voulais-tu que je t’appelle ?»",
+          "translation": "“The hens at the convent are still brooding,” Léa read. Then she looked up. “We were carrying those boxes while you were bringing us portions of cake. Do you remember?” Benoît replied, “Of course. But my brother’s sons cut the telephone wires. How did you expect me to call you?”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Distinguish couvent the convent from couvent the verb, and portions the verb from portions the noun.",
+            "Distinguish fils meaning sons from fils meaning wires.",
+            "Keep Léa and Benoît clear, with natural liaison and a mildly incredulous final question."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. The opening is a short invented reading exercise inside natural dialogue; it deliberately tests French heteronyms. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-fr-narration",
+          "title": "Le dernier train",
+          "text": "La pluie venait de cesser lorsque le dernier train entra en gare. Claire descendit avec le violon qu’elle avait enfin fait réparer. Elle voulait surprendre son père, mais il l’attendait déjà près de la sortie, deux tasses de thé à la main.\n\n«Comment savais-tu que je rentrais aujourd’hui ?» demanda-t-elle.\n\n«Je ne le savais pas. Alors je suis venu chaque soir cette semaine.» Dehors, un taxi klaxonna. Ni l’un ni l’autre ne fit un pas.",
+          "translation": "The rain had just stopped when the last train entered the station. Claire got off with the violin she had finally had repaired. She wanted to surprise her father, but he was already waiting near the exit, holding two cups of tea.\n\n“How did you know I was coming home today?” she asked.\n\n“I didn’t know. So I came every evening this week.” Outside, a taxi sounded its horn. Neither of them took a step.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Keep French liaison, elision and phrase grouping smooth over a long passage.",
+            "Separate narration from the two quoted voices without theatrical exaggeration.",
+            "Finish the final negative construction clearly."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
         {
           "id": "fr-rainbow",
           "text": "Un arc-en-ciel est un photométéore, un phénomène optique se produisant dans le ciel, visible dans la direction opposée au Soleil quand il brille pendant la pluie.",
@@ -984,6 +1508,51 @@
       "locale": "pt-BR",
       "samples": [
         {
+          "id": "challenge-pt-numbers",
+          "title": "Datas, preços e códigos",
+          "text": "Confirme o pedido A-2048 até as 08h05 de 14 de março de 2027. O preço é R$ 1.280,50, com desconto de 15% e depois uma taxa de 6%. Atualize a versão 2.9 para 3.10 e mantenha o código 0907.",
+          "translation": "Confirm order A-2048 by 08:05 on March 14, 2027. The price is 1,280.50 Brazilian reais, with a 15% discount followed by a 6% fee. Update version 2.9 to 3.10 and keep code 0907.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Read Brazilian reais and decimal comma correctly.",
+            "Distinguish software versions from decimals and clock time.",
+            "Preserve the leading zero in code 0907."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Brazilian Portuguese locale and currency are intentional. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-pt-context",
+          "title": "Sentido, nomes e emoção",
+          "text": "«Eu gosto deste acordo, mas gosto não se discute», disse João. «Ontem pôde esperar; hoje ele pode sair antes». Inês abriu a janela e perguntou: «Você vai colher as flores ou buscar a colher na cozinha?» Ele riu: «Primeiro a colher. O almoço já está pronto, e eu não quero que esfrie».",
+          "translation": "“I like this arrangement, but there’s no arguing about taste,” João said. “Yesterday he was able to wait; today he can leave earlier.” Inês opened the window and asked, “Are you going to pick the flowers or fetch the spoon from the kitchen?” He laughed. “The spoon first. Lunch is ready, and I don’t want it to get cold.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Distinguish verbal gosto from the noun gosto; listen to vowel quality.",
+            "Distinguish past pôde from present pode and verb colher from noun colher.",
+            "Keep João and Inês clear, with natural nasal vowels and a light final reply."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Brazilian Portuguese. Regional vowel realization varies; judge contextual consistency rather than one accent. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-pt-narration",
+          "title": "Chá na estação",
+          "text": "A chuva tinha acabado quando o último trem chegou à estação. Marina desceu segurando o violino que finalmente conseguira consertar. Queria fazer uma surpresa ao pai, mas ele já estava perto da saída, com duas xícaras de chá nas mãos.\n\n«Como você sabia que eu voltaria hoje?», ela perguntou.\n\n«Eu não sabia. Por isso vim todas as noites desta semana.» Do lado de fora, um táxi buzinou. Nenhum dos dois deu um passo.",
+          "translation": "The rain had stopped when the last train arrived at the station. Marina got off holding the violin she had finally managed to repair. She wanted to surprise her father, but he was already near the exit, holding two cups of tea.\n\n“How did you know I would come back today?” she asked.\n\n“I didn’t know. That’s why I came every night this week.” Outside, a taxi sounded its horn. Neither of them took a step.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Keep Brazilian Portuguese rhythm and nasal vowels stable through narration.",
+            "Pause naturally between paragraphs and preserve the warm reveal.",
+            "Do not rush or drop the final two sentences."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
           "id": "pt-rainbow",
           "text": "Um arco-íris, também popularmente denominado arco-da-velha, é um fenômeno óptico e meteorológico que separa a luz do sol em seu espectro contínuo quando o sol brilha sobre gotículas de água suspensas no ar.",
           "translation": "A rainbow, also popularly called arco-da-velha, is an optical and meteorological phenomenon that separates sunlight into its continuous spectrum when the Sun shines on water droplets suspended in the air.",
@@ -1015,6 +1584,51 @@
       "name": "Russian",
       "locale": "ru-RU",
       "samples": [
+        {
+          "id": "challenge-ru-numbers",
+          "title": "Даты, суммы и коды",
+          "text": "Подтвердите заказ A-2048 до 08:05 14 марта 2027 года. Цена — 1 280,50 ₽, скидка — 15%, затем сбор — 6%. Обновите версию 2.9 до 3.10 и сохраните код 0907. Если сумма неверна, позвоните по номеру +7 495 123-45-67.",
+          "translation": "Confirm order A-2048 before 08:05 on March 14, 2027. The price is 1,280.50 rubles, with a 15% discount followed by a 6% fee. Update version 2.9 to 3.10 and keep code 0907. If the amount is wrong, call +7 495 123-45-67.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Use appropriate Russian number forms for dates, rubles and percentages.",
+            "Keep version numbers separate from prices and the clock time.",
+            "Preserve zero in code 0907 and group telephone digits intelligibly."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-ru-context",
+          "title": "Ударение и смысл",
+          "text": "«На двери старого замка сломался замок», — сказала Мария. «Я плачу за ремонт и чуть не плачу от досады». Алексей убрал ключи: «Потом узнаем, сколько это стоит. Пока машина стоит, можно пообедать». Она вздохнула: «Только быстро. В понедельник нужно забрать документы, а не начинать всё сначала».",
+          "translation": "“The lock on the door of the old castle broke,” Maria said. “I’m paying for the repair, and I’m almost crying with frustration.” Alexei put away the keys. “We’ll find out later how much it costs. While the car is stationary, we can have lunch.” She sighed. “Just make it quick. On Monday we need to collect the documents, not start everything all over again.”",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Distinguish за́мка the castle from замо́к the lock.",
+            "Distinguish плачу́ meaning I pay from пла́чу meaning I cry.",
+            "Distinguish сто́ит meaning it costs from стои́т meaning it is stationary; keep the final request brisk."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0. Stress marks appear only in listening cues, not synthesis input. Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
+        {
+          "id": "challenge-ru-narration",
+          "title": "Последний поезд",
+          "text": "Дождь закончился как раз перед прибытием последнего поезда. Анна вышла на платформу со скрипкой, которую наконец удалось починить. Она хотела удивить отца, но он уже ждал у выхода и держал в руках два стакана горячего чая.\n\n«Откуда ты знал, что я приеду сегодня?» — спросила она.\n\n«Я не знал. Поэтому приходил каждый вечер на этой неделе». За стеклянной дверью просигналило такси. Ни один из них не двинулся с места.",
+          "translation": "The rain stopped just before the last train arrived. Anna stepped onto the platform with the violin she had finally managed to have repaired. She wanted to surprise her father, but he was already waiting at the exit, holding two glasses of hot tea.\n\n“How did you know I would arrive today?” she asked.\n\n“I didn’t know. That’s why I came every evening this week.” Beyond the glass door, a taxi sounded its horn. Neither of them moved.",
+          "difficulty": "challenging",
+          "listenFor": [
+            "Keep Russian lexical stress and clause endings stable across the long passage.",
+            "Pause at paragraph boundaries and make the father’s reply quiet and warm.",
+            "Keep unstressed vowels natural without swallowing names or the ending."
+          ],
+          "notes": "Original evaluation passage dedicated to CC0.  Original text and English translation: Voice Compare, CC0. These are intended readings to listen for, not an automatic score. FAS currently has no supported generator for this language; compare installed device voices below.",
+          "clips": [],
+          "requests": []
+        },
         {
           "id": "ru-rainbow",
           "text": "Радуга, атмосферное, оптическое и метеорологическое явление, наблюдаемое при освещении ярким источником света множества водяных капель.",

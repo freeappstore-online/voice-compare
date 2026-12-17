@@ -16,6 +16,6 @@
     "build": "pnpm --filter @voice-compare/web build",
     "preview": "pnpm --filter @voice-compare/web preview",
     "typecheck": "pnpm --filter @voice-compare/web exec tsc -b",
-    "test": "pnpm --filter @voice-compare/web test"
+    "test": "node --test scripts/community.test.mjs && pnpm --filter @voice-compare/web test"
   }
 }

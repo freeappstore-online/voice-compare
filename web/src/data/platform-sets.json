@@ -1,0 +1,110 @@
+[
+  {
+    "id": "en-kokoro-v1-0-af_heart",
+    "modelId": "en-kokoro-heart",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "af_heart",
+    "language": "en",
+    "communitySet": "03cea35c-641a-448c-abdd-00d3be5349ac"
+  },
+  {
+    "id": "en-kokoro-v1-0-am_michael",
+    "modelId": "en-kokoro-michael",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "am_michael",
+    "language": "en",
+    "communitySet": "5e3e7334-07aa-4e3f-bbda-4a8066edf478"
+  },
+  {
+    "id": "en-kokoro-v1-1-zh-af_maple",
+    "modelId": "fas-kokoro-v11-maple",
+    "model": "kokoro",
+    "modelVersion": "v1.1-zh",
+    "voice": "af_maple",
+    "language": "en",
+    "communitySet": "f91a256f-bf76-4a50-b011-492f8b9b8157"
+  },
+  {
+    "id": "en-kokoro-v1-1-zh-bf_vale",
+    "modelId": "fas-kokoro-v11-vale",
+    "model": "kokoro",
+    "modelVersion": "v1.1-zh",
+    "voice": "bf_vale",
+    "language": "en",
+    "communitySet": "61ef67c2-e63e-4564-b452-34fcf86c2030"
+  },
+  {
+    "id": "en-melotts-zh_en-melo",
+    "modelId": "fas-melotts-en",
+    "model": "melotts",
+    "modelVersion": "zh_en",
+    "voice": "melo",
+    "language": "en",
+    "communitySet": "343d2cdf-8501-468f-897a-71aea0ab2f74"
+  },
+  {
+    "id": "zh-kokoro-v1-0-zm_yunxi",
+    "modelId": "zh-kokoro-yunxi",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "zm_yunxi",
+    "language": "zh",
+    "communitySet": "8f9c025b-3235-4f0f-8c20-fdaf785d210c"
+  },
+  {
+    "id": "zh-kokoro-v1-0-zf_xiaoyi",
+    "modelId": "zh-kokoro-xiaoyi",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "zf_xiaoyi",
+    "language": "zh",
+    "communitySet": "8b643f7f-6394-4924-b1c1-5b59d0ce1a29"
+  },
+  {
+    "id": "zh-kokoro-v1-1-zh-zf_001",
+    "modelId": "zh-kokoro-v11-001",
+    "model": "kokoro",
+    "modelVersion": "v1.1-zh",
+    "voice": "zf_001",
+    "language": "zh",
+    "communitySet": "c233d0a9-a081-4000-ade9-033efa89b47d"
+  },
+  {
+    "id": "zh-kokoro-v1-1-zh-zm_041",
+    "modelId": "fas-kokoro-v11-041",
+    "model": "kokoro",
+    "modelVersion": "v1.1-zh",
+    "voice": "zm_041",
+    "language": "zh",
+    "communitySet": "ee15cd8f-5467-4788-9db2-408ecb89c765"
+  },
+  {
+    "id": "zh-melotts-zh_en-melo",
+    "modelId": "zh-melotts",
+    "model": "melotts",
+    "modelVersion": "zh_en",
+    "voice": "melo",
+    "language": "zh",
+    "communitySet": "24f19fc4-d975-4871-b8f0-d4ca55b896e8"
+  },
+  {
+    "id": "es-kokoro-v1-0-ef_dora",
+    "modelId": "fas-kokoro-es-dora",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "ef_dora",
+    "language": "es",
+    "communitySet": "25b3471a-a7a0-4ea0-aec9-90b780f5df9c"
+  },
+  {
+    "id": "es-kokoro-v1-0-em_alex",
+    "modelId": "fas-kokoro-es-alex",
+    "model": "kokoro",
+    "modelVersion": "v1.0",
+    "voice": "em_alex",
+    "language": "es",
+    "communitySet": "988e3d20-24fa-4efa-b130-e71c58edad68"
+  }
+]

@@ -4,7 +4,7 @@ A listening workbench for developers choosing text-to-speech voices. Select a la
 
 Live: https://voice-compare.freeappstore.online · App ID: `voice-compare`
 
-The initial library has 6 languages (Mandarin, English, Spanish, French, Portuguese, Russian), 26 passages and 62 recording options across 27 voice configurations. Voice configurations include distinct voices and pronunciation frontends; they are not 27 independent model families. The engine families are Kokoro, MeloTTS, eSpeak NG, Matcha-TTS and VITS/Piper. Human recordings are explicitly labelled references.
+The library covers 6 languages (Mandarin, English, Spanish, French, Portuguese, Russian). It includes 20 original challenging passages plus the initial 26 passages and 62 recording options. New challenge recordings are requested through FAS and become playable only after publication. Voice configurations include distinct voices and pronunciation frontends, rather than counting as independent model families. The engine families are Kokoro, MeloTTS, eSpeak NG, Matcha-TTS and VITS/Piper. Human recordings are explicitly labelled references.
 
 This is a developer listening tool. Public research, including the [Open TTS Leaderboard](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard), [TTS Arena](https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2), and [CN-NewsTTS Bench](https://github.com/Jayden-X-L/cn-news-tts-bench), is linked for broader evaluation. The app does not invent scores or imply that every model has been tested in every language.
 
@@ -36,3 +36,22 @@ Kokoro weights are Apache-2.0; MeloTTS is MIT. eSpeak's separately licensed work
 Official sherpa-onnx and Piper recordings remain remote links with their sample pages and model cards credited. Dataset and model licences are per voice, not inherited from this app's MIT code licence. The selected Piper model cards identify CC0/CC BY data; rainbow sample text and its English translation carry the Wikipedia source links and CC BY-SA notice in catalogue notes. Follow those source licences when redistributing.
 
 To add a recording, add its model metadata and a clip on the matching exact-text passage, with translation, source URL, voice/version and provenance. Use a separate passage if text differs. Validate the audio URL, decode/playback, text alignment, model mapping, licence and responsive layout before publishing.
+
+## Challenging passages and FAS generation
+
+The challenging set is original CC0 text with English translations and listening cues: raw dates/money/percentages/identifiers, contextual readings and polyphones, longer expressive narration, and mixed-script/acronym passages. The exact source text is sent unchanged to every voice; numbers are not rewritten to hide normalization failures. These are listening prompts, not scored benchmarks.
+
+`web/src/data/platform-sets.json` records 12 representative voice/language configurations across all three currently runnable FAS model packages: Kokoro v1.0, Kokoro v1.1-zh and MeloTTS zh_en. There are 46 requests covering English, Spanish and Mandarin. A request is not a recording: Compare reads each set's public manifest and offers Play only for published artifacts, with a manual refresh and visible pending/error states. Publication is not listener review.
+
+The live catalogue is shown under Models. The 2026-12-17 runner audit found that Kokoro v1.0 advertises eight languages but the native generators currently implement only en/es/zh; the browser generator handles English only. Kokoro v1.1-zh and MeloTTS handle en/zh on native generators. Piper Russian Denis is approved but has no supported runner. French, Portuguese and Russian challenging passages therefore offer device voices; their existing official demos remain available. Qwen, Fish Speech and CosyVoice are not in the current FAS catalogue.
+
+Use **Actions → Generate comparison samples** on main to request work, with an optional read-only dry run. The workflow uses the app's pinned GitHub OIDC identity, persists created set IDs even after partial failure, and redeploys if IDs change. It queues public curated text only. A signed-in owner can also run:
+
+```sh
+node scripts/community.mjs --dry-run
+node scripts/community.mjs --local-session
+```
+
+The second command uses the normal `fas login` session, never prints credentials, and creates platform sets/jobs; it does not run a TTS model. Normal FAS contributor devices render the work. The initial operator run uses FAS Desktop 1.0.9's native generator through the FAS SDK's claim/lease/upload path, with its installed pinned model packages and FFmpeg AAC export. It is scoped to this app's sets; the server independently verifies and publishes each upload. No new audio is committed to this repository.
+
+Once a key is queued its text is immutable. Changed wording requires a new key/version. Keep unsupported model/language combinations out of the request plan instead of queueing work that no current contributor can perform.

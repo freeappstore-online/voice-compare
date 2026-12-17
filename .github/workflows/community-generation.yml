@@ -1,0 +1,53 @@
+name: Generate comparison samples
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate and list requests without creating sets or jobs
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comparison-generation
+  cancel-in-progress: false
+
+jobs:
+  request:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Request platform recordings
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = true ]; then
+            node scripts/community.mjs --dry-run
+          else
+            node scripts/community.mjs
+          fi
+      - name: Retain set ids and publish pending/ready controls
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- web/src/data/catalog.json web/src/data/platform-sets.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add web/src/data/catalog.json web/src/data/platform-sets.json
+          git commit -m 'Register platform comparison generation sets'
+          git pull --rebase
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main

@@ -1,6 +1,7 @@
+import type { GenerationRequest } from './platformGeneration';
 export type Model = { id: string; name: string; version?: string; voice?: string; description?: string; sourceUrl?: string; modelCardUrl?: string; license?: string; fleet?: string[] };
 export type Clip = { id: string; modelId: string; url: string; sourceLabel?: string; sourceUrl?: string; kind?: string };
-export type Sample = { id: string; text: string; translation: string; pinyin?: string; notes?: string; sourceUrl?: string; clips: Clip[] };
+export type Sample = { id: string; text: string; translation: string; pinyin?: string; notes?: string; sourceUrl?: string; title?: string; difficulty?: 'challenging'; listenFor?: string[]; requests?: GenerationRequest[]; clips: Clip[] };
 export type Language = { id: string; name: string; locale: string; samples: Sample[] };
 export type Catalog = { updatedAt: string; models: Model[]; languages: Language[] };
 
